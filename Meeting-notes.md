@@ -1,4 +1,4 @@
-# Biweekly VTCs
+# Biweekly VTCs: Mondays at 1pm on https://esrf.vidyocloud.com/join/q0zkRjp3zk
 
 ## 2019-06-24
 
