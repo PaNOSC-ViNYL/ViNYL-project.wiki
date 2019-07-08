@@ -239,7 +239,7 @@ are possible
 
 #### ESS
     - Mads reports on the European Neutron Science Conference where he presented
-      his work on McStas and received many valuable comments which he will take 
+      his work on McStas and received many valuable comments which he will take
       into account in his work over the next time
     - One activity is to make McStasScript installable via pip
 
@@ -309,9 +309,6 @@ are possible
 ### AoB:
 
     - Next VTC is scheduled for July 22.
-
-
-
 
 ## 2019-06-24
 
