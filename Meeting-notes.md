@@ -1,5 +1,36 @@
 # Biweekly VTCs: Mondays at 1pm on https://esrf.vidyocloud.com/join/q0zkRjp3zk
 
+# 2019-07-08
+Participants:
+   • Carsten (EuXFEL)
+   • Aljosa (CERIC-ERIC)
+   • Andy (ESRF)
+
+## Reports from partner RIs
+### CERIC-ERIC (Aljosa)
+   • Work on WISE progressing
+   • Optimizing the code after rewriting it in python (previously IDL)
+   • Had discussion about coupling WISE to SIMEX
+      ◦ Should coordinate with dev. of openpmd domain extensions (Carsten)
+   • No work planned on COMSYL so far
+
+### EuXFEL (Carsten)
+   • Breakdown of Task 5.1 and Deliverable 5.1 for SIMEX → https://github.com/eucall-software/simex_platform/issues/171 (WIP)
+   • Working on a “repo2binder” script to enable simex-as-a-service on binder.
+      ◦ DESY/XFEL considers installing a binderhub instance, this would make a good test case
+   • Hiring: Juncheng E will start on July 16th
+   • Suggestions from Andy:
+      ◦ Consider making minimal addition to openpmd hdfs which would make them nexus compatible
+      ◦ Identify and contact potetial users
+      ◦ Review WP5 section of panosc website
+      ◦ Contact Manolo in regular intervals to coordinate work on oasys
+
+## AoB:
+   • Next VTC is scheduled for July 22.
+   • Meeting notes are published on https://github.com/PaNOSC-ViNYL/ViNYL-project/wiki/Meeting-notes
+
+
+
 ## 2019-06-24
 
 ### Reports from partner RIs
