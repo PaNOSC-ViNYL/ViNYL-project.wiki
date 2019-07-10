@@ -1,5 +1,3 @@
-# Biweekly VTCs: Mondays at 1pm on https://esrf.vidyocloud.com/join/q0zkRjp3zk
-
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
 ## 2019-07-08
