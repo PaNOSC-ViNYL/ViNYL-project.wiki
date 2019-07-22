@@ -1,5 +1,40 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2019-07-22
+**Participants:**
+
+    - Juncheng E (EuXFEL)
+    - Mads Bertelsen (ESS)
+    - Zsolt Lech (ELI-ALPS)
+    - Carsten Fortmann-Grote
+
+### Reports from partner RIs
+
+#### ESS
+    - Mads reports on the European Neutron Science Conference where he presented
+      his work on McStas and received many valuable comments which he will take
+into account in his work over the next time
+    - One activity is to make McStas (and python bindings) installable via pip
+
+#### EuXFEL
+    - new hire Juncheng E started on July 15th, will continue the dev. and
+      maintenance of simex
+    - Carsten reports on efforts to make simex usable as a binder service with
+      repo2binder. Difficulties are in resolving all backengine's dependencies,
+      e.g. mkl. mkl via conda leads to runtime exceptions in the wavefront propagation
+      module
+    - Carsten invites all to review the wp5 relevant sections of the panosc
+      website (see Andy's comments from last vtc).
+
+#### ESS
+    - Zsolt reports on progress in writing a converter for EPOCH output to
+      McStas input, prototype is ready for application
+        - Carsten comments that a conversion to/from openpmd would also be
+          desirable (in view of D5.1, T5.1)
+
+### AoB
+    - Next VTC scheduled for August 12 at 1 pm (Carsten not available on Aug. 5)
+
 ## 2019-07-08
 
 **Participants:**
