@@ -226,7 +226,6 @@ are possible
        - suggest to have joint wp5/wp8 session
        - Nicoletta (Communications WP) asks to check listing of software development projects on website.
 
-
 ## 2019-07-22
 **Participants:**
 
