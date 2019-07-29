@@ -6,7 +6,7 @@
     - Juncheng E (EuXFEL)
     - Mads Bertelsen (ESS)
     - Zsolt Lech (ELI-ALPS)
-    - Carsten Fortmann-Grote
+    - Carsten Fortmann-Grote (EuXFEL)
 
 ### Reports from partner RIs
 
@@ -26,7 +26,7 @@ into account in his work over the next time
     - Carsten invites all to review the wp5 relevant sections of the panosc
       website (see Andy's comments from last vtc).
 
-#### ESS
+#### ELI-ALPS
     - Zsolt reports on progress in writing a converter for EPOCH output to
       McStas input, prototype is ready for application
         - Carsten comments that a conversion to/from openpmd would also be
