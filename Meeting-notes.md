@@ -12,7 +12,8 @@
 
 #### ESS
     - Mads reports on the European Neutron Science Conference where he presented
-      his work on McStas and received many valuable comments which he will take into account in his work over the next time
+      his work on McStas and received many valuable comments which he will take 
+      into account in his work over the next time
     - One activity is to make McStasScript installable via pip
 
 #### EuXFEL
