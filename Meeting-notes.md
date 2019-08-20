@@ -1,5 +1,50 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2019-08-19
+**Participants**
+   - Juncheng E (EuXFEL)
+   - Carsten Fortmann-Grote (EuXFEL)
+   - Aljosa Haffner (CERIC-ERIC)
+   - Andy Goetz (ESRF)
+   - Mads Bertelsen (ESS)
+   - Thomas Rod (ESS)
+
+### Reports from partner RIs
+#### XFEL
+   - Juncheng is working on a openpmd domain extension
+     - Is in contact with core developers, will meet some in Dresden when
+       travelling there next month.
+#### ESS
+   - Work on McStas API is progressing
+   - now installable from pypi
+   - Awaiting guidelines and experiences from implementing openpmd in simex
+     before doing so in McStas
+
+#### CERIC
+   - Implementing deformable mirrors in oasys
+   - Work on wise program for wavefront propagation is progressing
+   - Openpmd seems good canditate for wise metadata standard
+   - Currently facing the issue that wise version in use at ELETTRA has diverged
+     from the public github hosted version, need to merge both to enable
+collaborative development.
+   - Should contact Jamie Hall at ILL to discuss access to oasys through VISA
+     remote desktop solution.
+   - A. will attend Oasys workshop in US.
+
+#### Panosc management board
+   - Announces HDF5 workshop next month at ESRF, organized by hdf working group
+   - expands workshop next month in Hamburg (Carsten or Juncheng should attend)
+   - Annual meeting in November (Carsten will try to make it.)
+
+### Discussion/suggestions
+   - Name showcase examples to simulate with panosc
+   - Annual meeting:
+       - Thomas suggests to avoid parallel sessions so cross-wp meetings
+are possible
+       - suggest to have joint wp5/wp8 session
+       - Nicoletta (Communications WP) asks to check listing of software development projects on website.
+
+
 ## 2019-07-22
 **Participants:**
 
