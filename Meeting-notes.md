@@ -1,5 +1,38 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2019-09-02
+**Participants**
+
+   - Juncheng E (EuXFEL)
+   - Carsten Fortmann-Grote (EuXFEL)
+   - Aljosa Haffner (CERIC-ERIC)
+   - Mads Bertelsen (ESS)
+   - Thomas Rod (ESS)
+
+### Updates from partner RIs
+#### EuXFEL
+   - Juncheng reports on recent visit to HZDR:
+       - talked to Michael Bussmann about involvement in WP5, he would be happy to contribute
+       - Will suggest to invite him to annual meeting to present openPMD
+   - works on openPMD extension for MD data, will have draft next week
+
+### ESS
+   - Mads reports about being added to a SCRUM team
+   - work on McStas python API is progressing
+   - will present work at ICANS conference
+
+### CERIC-ERIC (ELETTRA)
+   - Aljosa is about to merge the GUI version of WISE into the git repo
+   - will use numba for just-in-time compilation
+   - It was clarified that we pursue a RDP-like solution to expose OASYS as a web service, not a web (browser) based solution
+   - this is considered a useful feature at ELETTRA
+
+### TODOs
+   - Carsten reports on outstanding items as per project management council:
+       - KPIs: Everybody should draft KPIs for their contributions, to be discussed in the next meetings
+       - Financial reporting: To be done by one person per partner RI
+       - Intermediate milestones: We shall define intermediate milestones for the periods of more than 4 months without a project milestone or deliverable. Carsten is working on this.
+
 ## 2019-08-19
 **Participants**
    - Juncheng E (EuXFEL)
