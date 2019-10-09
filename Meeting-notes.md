@@ -1,5 +1,122 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2019-10-07
+**Participants**
+
+   - Carsten Fortmann-Grote (EuXFEL)
+   - Aljosa Haffner (CERIC-ERIC)
+   - Mads Bertelsen (ESS)
+   - Thomas Rod (ESS)
+   - Mousumi Upadhyay Kahaly (ELI)
+   - Zsolt Lech (ELI)
+
+### Deliverable 5.1
+    - Carsten gives feedback to Aljosa regarding possible hierarchy for the
+      photon ray-tracing domain extension:
+        data/
+             1/
+               particles/
+                         rays/
+                              0/
+                                position/
+                                         x
+                                         y
+                                         z
+                                velocity/
+                                         x
+                                         y
+                                         z
+                                ...
+                              1/
+                                ...
+
+     only one timepoint necessary here since no explicit time dependance
+
+### Report from partner RIs
+#### ESS
+    - Mads has drafted a domain extension for neutron raytracing. Here time has
+      to be taken into account
+    - Carsten will review the code and provide feedback via github.
+
+#### XFEL
+    - Domain extensions for MD and wavefront propagation are ready for the
+      report, final touches required to make it work with the openpmd API.
+        - There is only one API, should recognize the required and optional data
+          by specifing the domain extension through the API. Not one API per
+domain.
+
+#### ELI
+    - Mousumi has looked into requirements for the NOMAD database
+        - accepts output from QuantumEspress
+        - will develop python tools to convert to/from openpmd
+    - Zsolt is about to run a neutron source PIC simulation and converter to
+      openpmd that will allow feeding the data to McStas/neutron raytracing.
+
+### AoB
+    - Thomas inquires about attendance to the annual meeting. All but Carsten
+      will be present.
+    - Thomas suggests to have a separate workpackage meeting (possibly invite relevant other WP representatives). Carsten will discuss with Juncheng.
+    - Next VTC on October 14
+
+### Reports from partner RIs
+#### ESS
+
+## 2019-09-16
+**Participants**
+
+   - Juncheng E (EuXFEL)
+   - Carsten Fortmann-Grote (EuXFEL)
+   - Aljosa Haffner (CERIC-ERIC)
+   - Mads Bertelsen (ESS)
+   - Thomas Rod (ESS)
+   - Mousumi Upadhyay Kahaly (ELI)
+
+### Reports from partner RIs
+#### ESS
+    - Mads reports about his last development sprint, mainly code base review
+      for McStas
+    - Thomas reports from the EXPANDS meeting in Hamburg
+        - there's no simulation workpackage like ours
+        - strong interest to collaborate and utilize WP5 services in their
+          e-learning platform
+        - there is a e-learning platform workpackage, lead mostly by
+          PR people, not so technically oriented like panosc's WP8.
+
+#### EUXFEL
+    - Juncheng reports on progress on the openpmd extension for MD:
+        - A draft is ready, see https://github.com/ejcjason/MDDomainExtension
+        - next step is to add documentation
+        - Carsten to provide review comments
+        - prototype for IO also in progress
+
+
+    - Carsten presents a breakdown of tasks for the upcoming deliverable D5.1.
+      See https://github.com/PaNOSC-ViNYL/ViNYL-project/issues/19
+    - Carsten reports on progress on the wavefront domain extensions for
+      openpmd.
+
+#### ESS
+    - Mousumi works on a project on laser damage to structured surfaces with DFT
+      codes.
+    - Zsolt develops tools to connect PIC output to McStas neutron raytracing,
+      will study the dependence of the beam quality on the heavy water nozzle.
+    - Mousumi uses various DFT codes (VASP, QuantumEspresso, Octopus)
+        - will look into requirements for the NOMAD database and corresponding
+          conversion tools to develop in WP5
+
+#### CERIC-ERIC
+    - Oasys is now available to remote users either via rdp or plain ssh and
+      display forwarding
+    - Will approach Jamie Hall re. VISA software as RDP solution for HPC
+      platforms at the Panosc annual meeting.
+    - Where to host the service is not decided
+
+### AoB
+    - Juncheng mentions the LUME simulation platform under development at LCLS
+      (lead by Paul Fuoss). They focus more on e beam parameters and beam
+quality, could join SIMEX as downstream simulator. Also use openpmd as metadata
+standard
+
 ## 2019-09-02
 **Participants**
 
