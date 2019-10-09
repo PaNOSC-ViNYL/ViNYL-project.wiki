@@ -26,12 +26,6 @@
    - Next meeting on Oct.21 1pm.
     
 
-
-
-
-
-
-
 ## 2019-10-07
 **Participants**
 
