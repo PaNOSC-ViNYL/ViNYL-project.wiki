@@ -1,5 +1,37 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2019-10-14
+**Participants**
+   - Carsten Fortmann-Grote (EuXFEL)
+   - Aljosa Haffner (CERIC-ERIC)
+   - Juncheng E (EuXFEL)
+   - Andy Goetz (ESRF)
+
+### Deliverable 5.1
+   - Aljosa has a draft for photon raytracing, pull request created
+      - Carsten will review
+   - Carsten plans to merge wavefront and raytracing standards, prototype exists in simex. Aljosa mentions that in oasys, this is done by XOPPY, taking wavefronts from SRW.
+   - Juncheng is finalizing MD standard extension.
+       - Observes performance issues because many particle types to go into separate datagroups in openpmd-hdf5 file.
+       - Should scale with Zmax^4*Natom, every charge state and electronic configuration define a new particle species.
+       - not a problem for now, but may become forbidding in large systems simulation
+       - in that case, must consider in-memory passing of data, anyway.
+   - Carsten will present standard and IO tools for the wavefront standard next meeting.
+   - Juncheng will start writing the deliverable report. Template available on panosc google drive wp9. *Please derive a latex template and use overleaf for collaborative writing.*
+
+### AoB
+   - Andy inquires about speakers for WP5 overview talk at the annual meeting. JC will go and give the talk. Micha Bussmann is also invited but has not decided whether presenting or not.
+   - JC tried to connect to the WP8 online meeting last week but missed. Meeting took place as reported in PMC meeting.
+   - JC tasked to organize face-to-face Wp5 meeting in Hamburg in Q1 2020. Invite 1 or 2 reps from WP4 and 8.
+   - Next meeting on Oct.21 1pm.
+    
+
+
+
+
+
+
+
 ## 2019-10-07
 **Participants**
 
