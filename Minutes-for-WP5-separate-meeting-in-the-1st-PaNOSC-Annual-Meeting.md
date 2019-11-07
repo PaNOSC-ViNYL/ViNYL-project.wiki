@@ -32,4 +32,21 @@
 ## WP5 meeting in Hamburg in Q1 2020
 - Mads asked whether Carsten could give a half-hour talk about the future plan for the integration of the 3 parts (SimEx, McStas, and OASYS) of ViNYL during the meeting. For McStats, it's now not clear if it is going to be included in the SimEx framework or an independent python API with similar usage habits to that of SimEx.
   - Aljosa and Juncheng agree that it would be nice to have a clear integration plan of ViNYL.
+- We think it would be great if the date can be confirmed before Xmas. To hold it in Feb. could be a good choice.
+- People to invite
+  - Peter Willendrup from WP8
+  - Erik Knudsen for McXtrace
+  - Thomas Rod from WP8
+  - WP6 (cloud service)
+  - WP4 (data analysis)
+  - WP3 (raw data format)
 
+# Summary
+- Juncheng presented the application cases including the effects of the water layer of hydrated molecules on single particle imaging, experimental methodology validation, and experimental design.
+- Mads presented the simulation framework of McStas and demonstrated the usage of McStas-API with jupyter notebook.
+- Aljosa introduced the structure and usage of OASYS.
+- Information of background and current progress of each simulation tool was exchanged. 
+- KPI was discussed in the open discussion section.
+- Next tasks, milestones, and deliverables were checked. We are still on track.
+- People and date for WP5 meeting in Q1 2020 were discussed for the first time.
+- How the integrated platform should be like is still unclear and required clarification.
