@@ -47,7 +47,7 @@
 - Mads presented the simulation framework of McStas and demonstrated the usage of McStas-API with jupyter notebook.
 - Aljosa introduced the structure and usage of OASYS.
 - Information of background and current progress of each simulation tool was exchanged. 
-- KPI was discussed in the open discussion section, it will be reviewed by all the members of WP5, and then submit to Jordy.
+- KPI was discussed in the open discussion section, it will be reviewed by all the members of WP5, and then submit to Jordi.
 - Next tasks, milestones, and deliverables were checked. We are still on track.
 - People and date for WP5 meeting in Q1 2020 were discussed for the first time.
 - How the integrated platform should be like is still unclear and required clarification.
