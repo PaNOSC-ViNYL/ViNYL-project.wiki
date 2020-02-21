@@ -4,6 +4,10 @@
 **Participants**
     - Carsten Fortmann-Grote (EuXFEL)
     - Juncheng E (EuXFEL)
+### WP5 workshop organization
+    - Carsten has conflicting events at MPI, have to find a new date.
+    - Will try April 23/24 plus some other suggestion in May -> JE: Make new
+      doodle
 
 ## 2019-10-14
 **Participants**
