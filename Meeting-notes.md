@@ -1,5 +1,10 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2020-02-17  
+**Participants**
+    - Carsten Fortmann-Grote (EuXFEL)
+    - Juncheng E (EuXFEL)
+
 ## 2019-10-14
 **Participants**
    - Carsten Fortmann-Grote (EuXFEL)
