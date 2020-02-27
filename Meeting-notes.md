@@ -9,6 +9,56 @@
     - Will try April 23/24 plus some other suggestion in May -> JE: Make new
       doodle
 
+## 2020-02-13
+**Participants**
+    - Carsten Fortmann-Grote
+    - Mads Bertelsen 
+    - Juncheng E
+    - Zsolt Lech
+    - Mousumi  Upadhyay Kahaly 
+
+### API Design
+    - Mads presents possible strategies for adopting the API requirements in
+      McStas/McStasScript. Details at https://github.com/PaNOSC-ViNYL/ViNYL-project/blob/master/Docs/Reports/TDR/API/McStas_integration.md
+    -> Carsten's first reaction is to go with the 3rd alternative. To be
+confirmed after more careful analysis
+    - Question is discussed how API design should be aligned with WP6 (and other
+      WPs). No conclusion, should be kept in mind.
+
+### Workshop
+    - Need to provide more detailled task description to Zsolt and Mousumi
+
+### Update from ELI-ALPS
+    - Zsolt works on coupling EPOCH to McStas via openpmd, WIP
+    - Mousumi can provide simulation data from DFT for SIMEX/ViNYL simulations.
+provide more detailled task description to Zsolt and Mousumi
+
+### Update from ELI-ALPS
+    - Zsolt works on coupling EPOCH to McStas via openpmd, WIP
+    - Mousumi can provide simulation data from DFT for SIMEX/ViNYL simulations.
+        - Need more information on ASE
+
+### openpmd standard
+    - The beamphysics standard extension has adopted neutron raytracing in line
+      with our extension. Need to check for photon raytracing -> Aljosa.
+
+## 2020-01-20
+### API
+    - Carsten presents draft requirements for the APIs. Details at https://github.com/PaNOSC-ViNYL/ViNYL-project/blob/master/Docs/Reports/TDR/API/specifications.md and https://github.com/PaNOSC-ViNYL/ViNYL-project/blob/master/Docs/Reports/TDR/API/CFG_WP5-VTC_20200120.pdf
+    - Asked Mads to provide a similar presentation from the  McStas perspective
+      in next VTC.
+### Workshop
+    - Date is set for April 2 and 3
+    - External participants: Robert Rosca (WP4), Erik Knudsen (?)
+    - Indico site is up and running
+### openpmd extensions
+    - Will make pull requests to upstream, start with MD (Juncheng)
+### API
+    - Tasks created, more details from Carsten will follow, people assigned.
+### SIMEX
+    - Currently many installation issues -> TODO Carsten
+
+
 ## 2019-10-14
 **Participants**
    - Carsten Fortmann-Grote (EuXFEL)
