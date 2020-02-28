@@ -20,8 +20,7 @@
 ### API Design
     - Mads presents possible strategies for adopting the API requirements in
       McStas/McStasScript. Details at https://github.com/PaNOSC-ViNYL/ViNYL-project/blob/master/Docs/Reports/TDR/API/McStas_integration.md
-    -> Carsten's first reaction is to go with the 3rd alternative. To be
-confirmed after more careful analysis
+    -> Carsten's first reaction is to go with the 3rd alternative. To be confirmed after more careful analysis.
     - Question is discussed how API design should be aligned with WP6 (and other
       WPs). No conclusion, should be kept in mind.
 
@@ -29,12 +28,7 @@ confirmed after more careful analysis
     - Need to provide more detailled task description to Zsolt and Mousumi
 
 ### Update from ELI-ALPS
-    - Zsolt works on coupling EPOCH to McStas via openpmd, WIP
-    - Mousumi can provide simulation data from DFT for SIMEX/ViNYL simulations.
-provide more detailled task description to Zsolt and Mousumi
-
-### Update from ELI-ALPS
-    - Zsolt works on coupling EPOCH to McStas via openpmd, WIP
+    - Zsolt works on coupling EPOCH to McStas via openpmd, WIP (openpmd not yet supported by McStas, use ASCII)
     - Mousumi can provide simulation data from DFT for SIMEX/ViNYL simulations.
         - Need more information on ASE
 
