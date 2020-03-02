@@ -1,5 +1,29 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2020-03-02
+**Participants**
+    - Juncheng E
+    - Carsten FG
+    - Mads Bertelsen
+    - Aljosa Haffner
+### Workshop
+    * New date is April 23,24
+    * Can connect remotely if travel issues (corona pandemic)
+    * ESS: all travel must be authorized
+    * Aljosa: OK for now
+
+### Updates from Sites
+    * Carsten: Getting simex back on track
+    * Juncheng: Example study for lysozyme. SPB data available. Public? Not sure
+    * ESS may do the same for NScattering off Lysozyme
+    * Aljosa: Oasys available as webservice (RDesktop like), will demo on
+      workshop
+    * Mads: Windows support for McStasScript. 
+
+### Simex related:
+    * Carsten will keep fixing simex 
+    * Juncheng will help preparing the workshop (assign tasks to people).
+
 ## 2020-02-17  
 **Participants**
     - Carsten Fortmann-Grote (EuXFEL)
