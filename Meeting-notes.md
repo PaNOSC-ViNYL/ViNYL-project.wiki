@@ -1,4 +1,34 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-03-31
+**Participants**
+    - Juncheng E
+    - Carsten FG
+    - Mads Bertelsen
+    - Aljosa Haffner
+    - Mousumi Upadhyay-Kahaly
+    - Paolo Muti
+    - Shervin Nourbaksh
+    - Andrea Lorenzen (?)
+
+#### Introduction Shervin (ILL)
+    - HE Physics
+    - Detectors, DA (procesing, reducing)
+    - Higgs research
+    - broad software skills
+    - experience in simulations (CMS) on data analysis side
+
+### Introduction Andrea
+    - Postponed due to sound issues
+
+### Discussion on workshop format
+    - suggestion on sprint taken up positively
+    - Paolo: should still postpone the workshop
+    - Carsten presents tasks for the workshop
+
+### AoB:
+    - next meeting: April 7, 1pm
+    - presentation by Shervin
+    - introduction Andrea
 
 ## 2020-03-02
 **Participants**
