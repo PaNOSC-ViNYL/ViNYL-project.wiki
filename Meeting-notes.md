@@ -1,4 +1,72 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+
+## 2020-05-18
+## Cloud services
+- Can use prototype eosc-pan-jhub.desy.de
+- need egi aai account: aai.egi.eu
+
+## Tasks for D5.2
+- Carsten presented new tasks.
+- Assignees should review their tasks, write comments/question/ideas into the
+  issue
+- Will coordinate next meeting
+- No formal sprint at this time, maybe when mads has returned from vacation
+- Carsten will need mor material from all sites, stay alert.
+## Carsten
+    - Meetings
+    - Reporting due soon
+    - fixed pyviynyl dump issue
+## Juncheng
+    - hydrated molecules
+    - will do planning of assigned tasks and coordination
+## Aljosa
+- WISER development, getting ready for release for SPIE conference (testing)
+    - Adapting oasys for wavefront objects
+## Shervin
+- Working on simulation server for ILL
+- API linking GUI to server
+- Merge with jupyter notebook workflow
+- Looking into simex to see how can be used
+
+## Zsolt
+- Made change as requested per PR
+- juncheng will assist in fixing travis CI complaints
+
+## 2020-05-11
+**Participants**
+## M. Schuh: DESY provides resources for EGI, containerization.
+- 200 cores in cloud project, panosc can consume 1e6 CPU hours.
+- registration: umbrella for aai. currently: egi check in.
+    - need to get in touch with guseppe la rocca.
+- software provision: max-jhub. in testing: jhub, user prompted for profile. can
+-  aai.egi.eu
+- login to cloud: confluence pages with wp4. can then launch jhub, uses
+  openconnect (?).
+- set up VM with jupyter hub or docker.
+## Mads
+- on two weeks vacation after tomorrow, implemented type safety in
+  mcstas-script
+## Juncheng
+-  added random noise, custom panels for sfx demo, will polish demo
+  this week. tried to run emc, DA hard to run.
+## Shervin
+- chat with mads about serialization of parameter object of mcstas
+  script. should have database with all metadata that lead to result -> two
+collections. parameter tagging links to simulation blocks, cakce intermediate
+results. parameters should be grouped, Identify changes in earlier blocks.
+serialization into json. tries c++ api for mongo.
+## Zsolt
+- nothing to report
+
+
+## Upcoming reviews:
+- Need to draft review until June 1st:  
+    - List of dissemination activities
+        - event title, event type, title/type of contribution, number of
+          participants (not panosc internal meetings).
+- Need a 15 min summary presentation of WP5 activities until June 1st
+    - every WP5 collaborator to submit 2-3 slides.
+    
 ## 2020-03-31
 **Participants**
     - Juncheng E
