@@ -1,17 +1,22 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2020-05-18 Extraordinary meeting w/ LUME
+
+
+
 ## 2020-05-18
 ## Cloud services
 - Can use prototype eosc-pan-jhub.desy.de
 - need egi aai account: aai.egi.eu
 
 ## Tasks for D5.2
-- Carsten presented new tasks.
+- Carsten presented new tasks: https://github.com/PaNOSC-ViNYL/ViNYL-project/projects/8
 - Assignees should review their tasks, write comments/question/ideas into the
   issue
 - Will coordinate next meeting
 - No formal sprint at this time, maybe when mads has returned from vacation
-- Carsten will need mor material from all sites, stay alert.
+- Carsten will need more material for 18M report and review meeting from all sites, stay alert.
+
 ## Carsten
     - Meetings
     - Reporting due soon
