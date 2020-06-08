@@ -1,4 +1,54 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-06-08
+### Carsten
+    * feedback from the 18M review rehearsal: very positive, need to work a bit
+      on the tutorial (w/ juncheng)
+    * close to enable installation of simex in conda environment
+
+### Juncheng:
+    * worked on demo for wp4/wp5
+    * will continue on list of modules for documentation
+### Mads
+    * type checking progressing
+    * example library has many type errors
+    * add integration test
+    * proper review going on
+
+### Aljosa
+    * wiser: v1.0 postponed by some weeks
+    * works on example work spaces for elettra
+    * busy with ceric internal stuff due to politics
+### Mousumi
+    * office reopened, will return to panosc work soon.
+### Zsolt
+    * carsten needs to add dataset to zenodo
+    * change input file in notebook
+    * recommends to have another sprint
+    * eli alps hired another person -> mostly for wp8
+        - finished master thesis
+### shervin
+    * worked out first version for simulation server
+    * wanted to include mongo cpp api despite insufficient documentation
+    * started to look at wavefront, needs information on openpmd-wavefront
+      extension
+    * working on demo on simulation service
+
+
+## 2020-05-27 PMC meeting
+    
+## 2020-05-25
+### Juncheng
+- worked on 18M report
+- worked on demo for review meeting
+- error in travis build from tnsa ion interaction test
+- intensity_dump  function ready to be merged -> carsten
+
+### carsten
+- work on installation instructions for simex
+
+### Andrea
+- can look into simex installation with egi service on desy cloud infrastructure
+- carsten to send links to andrea
 
 ## 2020-05-18 Extraordinary meeting w/ LUME
 
