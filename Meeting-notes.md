@@ -1,4 +1,31 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+
+## 2020-06-15
+
+### Carsten:
+    * Preparing for review meeting.
+
+### Mousumi:
+    * DFT simulation for neutron. 
+    * Check the DFT simulation parameters.
+
+### Juncheng E:
+    * Listed the modules needed to be documented for SimEx last week.
+    * Will work on SimEx documentations this week.
+
+### Mads
+    * Read through the GitHub issue, it's not detailed enough. 
+    * Working on testing system for MacStas script.
+    * Next project: 3D detectors in MacStas.
+    * Could we have a Prioritizing list for the issue?
+
+### Shervin
+    * Went through the github issue, to include openPMD in neutron scattering.
+    * Failed to understand openPMD API, try to work on it slowly.
+ 
+### Andrea
+    * Has been following community development of HL7 standard, a standard used in medical records. If I learn anything is that standards are usually chosen by few, accepted by some, forced on many. In HL7 case study, "few" = hardware sellers.
+
 ## 2020-06-08
 ### Carsten
     * feedback from the 18M review rehearsal: very positive, need to work a bit
