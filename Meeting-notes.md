@@ -1,5 +1,31 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2020-06-22
+### Carsten
+    * review meeting, generally positive feedback, suggestion to integrate more
+      with other eosc cluster projects (eosc-life, ...)
+    * on vacation from july 6.
+### Mads
+    * detector systems: prototype running, will demo next week
+    * requests to prioritize the gh issues and provide more details.
+### Juncheng
+    * list of documentation needed modules
+        - needs help building docs locally, carsten answered
+    * spie meeting abstract -> will be online, talks available online
+### Aljosa
+    * wiser development, went deep into code
+    * ? contact to manolo: 
+    * discussion on prt openpmd: beamphysics extension close but not the same
+       - will prepare presentation and then meet with lume people to discuss
+         steps fw
+### Andrea: 
+    * nothing to report
+    * will think about possible involvement with repo2docker tasks.
+### Shervin:
+        - busy with mcpl to openpmd-api
+        - openpmd component in mcstas: c++ vs. c ?
+        - wednesday meeting on cameo py api.
+
 ## 2020-06-15
 
 ### Carsten:
