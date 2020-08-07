@@ -1,5 +1,19 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2020-08-07
+### Carsten
+    * Example notebook how to use wpg calculators
+    * Checked API refman
+### Juncheng
+    * RTD look for simex manual
+    * separated manual into sections
+    * problems to build refman -> need to have full simex library importable
+    * will make a doodle regarding 2nd sprint in september
+### Dan
+    * working on installing oasys ond desy's egi cloud server, WIP. Offers help for installing simex on the same platform
+
+## 2020-07-31
+
 ## 2020-06-22
 ### Carsten
     * review meeting, generally positive feedback, suggestion to integrate more
