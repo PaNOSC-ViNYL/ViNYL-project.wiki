@@ -1,4 +1,26 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-08-21
+### Juncheng
+* no presentation since content mostly known
+* documentation errors
+
+### Dan
+* openshift running on desy egi instance
+* can deploy to portal, add apps so partner can use them
+
+### Mads
+* openpmd i/o component
+* can write
+* expanded shervin's work to read into mcstas
+* issue in writing: only 1st chunk is written, debugging
+
+### Aljosa
+* wiser release, talked to manolo about shadow i/o with openpmd. widget exists
+
+### Next sprint:
+* most votes for 14-25 september, shervin's vote still missing
+
+
 
 ## 2020-08-07
 ### Carsten
