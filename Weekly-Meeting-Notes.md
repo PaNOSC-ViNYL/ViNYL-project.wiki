@@ -1,4 +1,42 @@
 # Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-08-28
+### Carsten 
+* Juncheng figured out issue with WPG in Simex
+
+### Mads
+* fixed openmpd read issue, now need parallel IO
+* works on tutorial notebook for wp8, 2nd notebook needed: carsten suggests wpg notebook, wip.
+
+### Dan
+* openshift cluster up
+* met aljosa to discuss various
+
+### Thomas
+* would like to see simex in e-learning platform, jupyter could work.
+* security issues: arbitrary c code executable?
+
+### Aljosa
+* wiser release in spie conference. very good feedback. list of bugs received
+* chat with andrea about what to do in sprint
+    * manolo started on openmpd widgets, copys from aljosa's last sprint devs
+    * validator
+    * viewer for h5nuvola for openpmd (?)
+
+### Andrea
+* issue with VE
+
+### Shervin
+* recuperated openpmd module for mcstas, almost finished.
+* MPI feature not obvious, maybe sth. for the sprint. 
+* File size doubles (hdf5 backend), mpcl still needed for temporary results. maybe adios better
+* probably conversion tool more suitable
+
+### AoB
+* Ideas for tasks and stories for the next sprint, please collect on https://github.com/PaNOSC-ViNYL/ViNYL-project/projects/9
+
+
+
+
 ## 2020-08-21
 ### Juncheng
 * no presentation since content mostly known
@@ -19,8 +57,6 @@
 
 ### Next sprint:
 * most votes for 14-25 september, shervin's vote still missing
-
-
 
 ## 2020-08-07
 ### Carsten
