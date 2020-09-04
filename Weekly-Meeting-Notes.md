@@ -1,4 +1,51 @@
-# Biweekly PaNOSC WP5 VTC: Mondays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+# Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+
+## 2020-09-04
+
+### Juncheng
+* working on the SimEx documentation
+
+### Carsten 
+* working on the propagation notebook
+* next week will prepare the sprint and present the tasks.
+
+### Mads
+* works on the notebook for WP8
+
+### Mousumi
+* Check SimEx examples
+* Prepare DFT simulation for the sprint
+
+### Zsolt
+* his organization changed, thus needed discussions with Carsten about
+his work arrangement.
+
+### Aljosa
+* considering about sprint tasks
+* OASYS WISER will be released soon.
+
+
+### Shervin
+* Data acquisition server for McStats from simulation 
+* Thinking about how to allow the user to select sample though the server interface
+* working on openPMD McStats
+* MongoDB to store McStats data
+
+### Dan
+* shared links for jupyter HDF viewer http://h5.apps.okd1.ceric.fedcloud.eu/#
+
+## 2020-08-28
+### Carsten 
+* Juncheng figured out issue with WPG in Simex
+
+### Mads
+* fixed openmpd read issue, now need parallel IO
+* works on tutorial notebook for wp8, 2nd notebook needed: carsten suggests wpg notebook, wip.
+
+### Dan
+* openshift cluster up
+* met aljosa to discuss various
+
 ## 2020-08-28
 ### Carsten 
 * Juncheng figured out issue with WPG in Simex
