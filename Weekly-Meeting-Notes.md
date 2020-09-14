@@ -1,5 +1,15 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2020-04-14 (2nd sprint starts)
+* We start with the tasks on D5.2 
+* Shervin can start working on the metarepo
+* Dan will help getting it to work on a cloud instance.
+
+## 2020-09-11
+* Carsten presents the tasks for next sprint: https://github.com/PaNOSC-ViNYL/ViNYL-project/projects/9
+* The sprint starts on Sept. 14
+* Daily scrum meeting at 9 on https://esrf.zoom.us/j/94346701995?pwd=S215aTd2T2l2Rk9USlVqQ1NXMEJzUT09
+
 ## 2020-09-04
 
 ### Juncheng
