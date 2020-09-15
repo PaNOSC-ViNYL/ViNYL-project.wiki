@@ -1,6 +1,29 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
-## 2020-04-14 (2nd sprint starts)
+## 2020-09-15 (Day 2 of the 2nd sprint)
+### Carsten
+* removed branches from simex
+* recommends to use develop branch for test installations (e.g. shervin)
+
+### Shervin
+* fights with installing simex, will try again with develop branch
+* waits for mcstas script to be released
+
+### Juncheng
+* cleaned up branches
+* will not merge gapd branch, still in development
+* plans to test example scripts
+* will assist Shervin
+
+### Mads
+* prepares mcstas script release
+* serialization (string representation)  needed more work
+* Carsten recommends using a standardized data format (eg json) for storing the serialized version.
+* release is on pip
+* will demo on ess jupyter hub
+
+
+## 2020-09-14 (2nd sprint starts)
 * We start with the tasks on D5.2 
 * Shervin can start working on the metarepo
 * Dan will help getting it to work on a cloud instance.
