@@ -1,4 +1,30 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-09-15 (Day 2 of the 2nd sprint)
+### shervin
+* installed simex
+* some changes to build system in PR:
+    * downgrade cmake to 3.11
+    * gapd not installed by default 
+    * will look into making a docker image, dan can help
+
+### carsten
+* crystfel updated
+* will implement one more feature in gauss photon source
+
+### juncheng
+* cleaned up all branches
+* will fix tests (locally bec. travis above size limit)
+* clean up in readme and install notes
+
+### aljosa
+* will finish two major wiser features today (focus find, focus sweep)
+* will have release ready by friday
+* pack wiser with oasys and rafec into docker container
+    -> can then deploy all services through docker!!!
+
+### mads
+* looking into docker recent developments: howto combining docker images
+* can make template of combined docker images
 
 ## 2020-09-15 (Day 2 of the 2nd sprint)
 ### Carsten
