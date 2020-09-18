@@ -1,5 +1,5 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
-## 2020-09-18 (Day 2 of the 2nd sprint)
+## 2020-09-18 (Day 5 of the 2nd sprint)
 ### Carsten
 * fixing tests for non-public backengines
 ### juncheng
@@ -20,7 +20,8 @@
 ### Plan for next week
 * prepare demos, if possible on the jupyter hub instance with new docker images.
 
-## 2020-09-16 (Day 2 of the 2nd sprint)
+## 2020-09-17 
+## 2020-09-16 (Day 3 of the 2nd sprint)
 ### shervin
 * installed simex
 * some changes to build system in PR:
