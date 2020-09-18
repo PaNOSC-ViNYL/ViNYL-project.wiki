@@ -1,5 +1,26 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
-## 2020-09-15 (Day 2 of the 2nd sprint)
+## 2020-09-18 (Day 2 of the 2nd sprint)
+### Carsten
+* fixing tests for non-public backengines
+### juncheng
+* works on several remaining simex issues to be fixed 
+### mads
+* draft for ms5.2 report
+* juncheng will move the draft to overleaf
+### dan 
+* pushed simex docker image: https://hub.docker.com/r/cloudbusting/simex-cloudbusting 
+* mcstas/mcstasscript: https://hub.docker.com/repository/docker/cloudbusting/mcstasscript-cloudbusting 
+* oasys: to be done today
+* jupyter hub: can't get the persistent storage on desy openstack
+### aljosa
+* finished the two features
+* docker images for oasys are available
+* new image with new features available next week
+
+### Plan for next week
+* prepare demos, if possible on the jupyter hub instance with new docker images.
+
+## 2020-09-16 (Day 2 of the 2nd sprint)
 ### shervin
 * installed simex
 * some changes to build system in PR:
