@@ -19,8 +19,24 @@
 
 ### Plan for next week
 * prepare demos, if possible on the jupyter hub instance with new docker images.
+ 
+## 2020-09-17 (Day 4 of the 2nd sprint)
+### Carsten
+* fixed tests, will continue with missing backengines
 
-## 2020-09-17 
+### juncheng
+* fixed mpi issues
+* distributed remaining issues between carsten and juncheng (in issue #43)
+
+### dan
+* reduced mcstas docker image size by ~1GB
+* has a openshift instance at desy now on egi test cloud
+
+### mads
+* made demo for jupyter hub, video. data not published yet
+* wants to read up on jupyter hub deployment
+* will draft M5.2 report
+
 ## 2020-09-16 (Day 3 of the 2nd sprint)
 ### shervin
 * installed simex
