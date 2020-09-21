@@ -1,4 +1,22 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-09-21
+### Carsten
+* patch genesis/ocelot
+* work on pyvinyl this week and if time permits on the source |+ prop notebook
+### Juncheng
+* cleanup and demo notebooks
+### Mads
+* continue work on MS5.2: added sections on pyvinyl
+* will try to make a pyvinyl dependend version of mcstasscript
+### aljosa
+* needs some discussion with luca rebuffi
+* some tweaks needed to automatically update docker images from pypi
+* will start on oasys as a service
+    * openpmd io update
+    * integration of services currently only possible in VUO
+    * meet carsten at 8pm in our zoom room
+
+
 ## 2020-09-18 (Day 5 of the 2nd sprint)
 ### Carsten
 * fixing tests for non-public backengines
