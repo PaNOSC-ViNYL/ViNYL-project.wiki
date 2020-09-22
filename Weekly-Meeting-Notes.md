@@ -1,4 +1,24 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-09-22
+### Carsten
+* PR to ocelot to fix observed test failure in simex tests
+* successfully tested xmdyn and xcsit calculators
+### Juncheng
+* observed some problems in reading geom files in 
+* merge simex forks into simex dev
+* will try to fix TNSA Calculator (sdf)
+### Mads
+* renaming mcstas script
+* testing mcxtrace
+* setup pyvynil for pypi and add as dependency
+* name suggestion for pypi package?
+* should take shervin into account
+### Aljosa
+* started on openpmd widget but needs to talk to manuel: py3.8 has problems with shadow3
+* modified existing widgets but not tested
+### 
+### AoB
+* informal "virtual coffee meeting" at 3pm in the same zoom
 ## 2020-09-21
 ### Carsten
 * patch genesis/ocelot
