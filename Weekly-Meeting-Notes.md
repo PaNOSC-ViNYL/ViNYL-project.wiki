@@ -1,4 +1,31 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-09-23
+### Carsten
+* meeting with aljosa
+* fixes to pyvinyl
+* will rename pyvinyl to libpyvinyl
+* will review x-raytracing openpmd extension
+* make pypi package
+
+### Juncheng
+* fixed sdf issue in TNSACalculator
+* merged all fixes to develop
+* will fix sdf cmake file in forked sdf repo
+
+### Mads
+* updated mcstasscript to support mcxtrace
+* needs more documentation
+* ILL-ESS user meeting: andy will give talk today, link will be 
+* will update milestone report
+* consider pyvinyl as possible interface to mcstas
+
+### Aljosa
+* will finish two widgets today
+* will start on validator widget that displays beam properties
+* Heard that RIs ran out of funds. 
+* ESRF works on hdf5 viewer, same as h5nuvola.
+
+
 ## 2020-09-22
 ### Carsten
 * PR to ocelot to fix observed test failure in simex tests
