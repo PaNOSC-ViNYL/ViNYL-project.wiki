@@ -1,4 +1,27 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-09-24
+### Carsten
+* reviewed raytracing extension
+* more discussion needed, shervin, mads, andrea, aljosa will schedule a meeting
+* libpyvinyl now available on pypi
+* will add documentation for libpyvinyl
+* will review MS5.2 report draft
+### Juncheng
+* simex prerelease 0.5
+* dan helped build a new docker image
+* make one base layer image and on top of that customized images for specific (hpc) systems
+* will try to add documentatian to libpyvinyl
+* will prepare demo notebook
+* should include jupyter for testing images
+## Dan
+* will assist Juncheng to get docker and demo notebooks up and running
+### Mads
+* cntd documentation
+### Shervin
+* tried to pull docker image
+* updated instructions for local installations
+* works well with conda but not without (mpi4py)
+* changes in readme should go into simex release
 ## 2020-09-23
 ### Carsten
 * meeting with aljosa
