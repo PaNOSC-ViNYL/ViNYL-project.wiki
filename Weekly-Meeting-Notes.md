@@ -1,4 +1,28 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+## 2020-09-25
+### Carsten
+* almost done with basic API documentation for libpyvinyl
+### Mads
+* straightened out missing reqs in mcstas docker image
+* will test the new image today
+* discovered pygments needs to be in 2.6.1
+### Juncheng
+* simex release: v0.5.0-alpha is tagged
+* documentation needs to be on gh-pages, for now have to build manually and push to gh-pages branch
+* demo notebook from 18M review updated
+* new demo for spi
+
+### Dan
+* still problems with MKL
+* will get some working version today
+
+### Aljosa
+* will not finish validator widget
+* IO widgets are finished
+* integrated into vuo version of oasys
+* will fill in details into MS5.2 report
+* improve oasys documentation
+
 ## 2020-09-24
 ### Carsten
 * reviewed raytracing extension
