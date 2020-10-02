@@ -1,3 +1,36 @@
+## Retrospective
+### Mads
+* + A lot got done
+* + understand role of libpyvinyl now
+* - much work was done in parallel
+* - releases took much longer than anticipated
+* -> should communicate expectations far ahead of the sprint
+
+### Juncheng
+* + many things got done
+* + many bugs fixed in simex although at slower pace
+* + thanks to dan for docker images
+* - nothing particular
+-> work better together, involve ELI people better
+
+### Carsten
+* + finished almost all tasks
+* + very dedicated, good team spirit
+* + better team collaboration than last sprint
+* - did not involve ELI people
+* - did not advance the simex tutorial
+* -> define tasks better fitted to personal profiles
+
+### Shervin
+not much to contribute since out of office most of the time
+* now working on MPI compatibility of openpmd (which was on the board)
+
+### Dan
+* + good experience to be on the sprint
+* + guidance went well
+* + inspiring, good team spirit
+* - mcstas docker image improvements expensive, so leave it for now.
+* - have not yet had any feedback on simex image (latest)
 
 ## Demo session
 ## Aljosa: 
