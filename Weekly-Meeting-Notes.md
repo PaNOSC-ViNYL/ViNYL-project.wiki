@@ -1,4 +1,6 @@
-# Weekly PaNOSC WP5 VTC: Fridays at 1pm on https://esrf.zoom.us/j/94346701995?pwd=S215aTd2T2l2Rk9USlVqQ1NXMEJzUT09)
+# Weekly PaNOSC WP5 VTC: Fridays at 1pm
+
+Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
 ## 2020-10-16
 ### MS5.2
