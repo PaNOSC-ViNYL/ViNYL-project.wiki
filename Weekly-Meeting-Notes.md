@@ -1,6 +1,44 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
 
+## 2020-10-16
+### MS5.2
+* Carsten scrolls through current status and points out assignments
 
+### D5.2
+* TODO: publish releases on zenodo, summarize all DOIs in a short document to be submitted with the Deliverable.
+
+### openpmd raytracing discussion
+* aljosa needs permission to create new repo
+* will contain finalized openpmd c++ api
+    * on top of openpmd api
+    * uses backend from openpmd-api
+
+### Shervin
+* py binding of cameo
+* currently testing (expected to end next week)
+* user connects to visa, choose experiment, have nomad program (interface to instrument), can switch to simulation
+* will use mads' prototype
+
+
+
+### Aljosa
+* in touch with Luca, now working in his requests
+* started on openpmd
+
+### Juncheng
+* out sick, now catching up
+* will work with dan on jupyter hub
+
+### Mads
+* documenting detectors in mcstas-script
+* mcstas script is to be obtained seperately from mcstas.
+* currently few users, training materials under review, will create more users (also through wp8)
+
+### Manuel 
+* following developments
+* Axel could work on workflow engine to be used with simulation libs (besides oasys)
+* catalogue of beamlines at esrf? potential issues when libs need update
+* aljosa comments that rafec container is rebuild on daily basis
 ## 2020-09-11
 * Carsten presents the tasks for next sprint: https://github.com/PaNOSC-ViNYL/ViNYL-project/projects/9
 * The sprint starts on Sept. 14
