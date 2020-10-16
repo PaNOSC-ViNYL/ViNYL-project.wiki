@@ -1,4 +1,4 @@
-# Weekly PaNOSC WP5 VTC: Fridays at 1pm on [esrf.vidyocloud.com/join/q0zkRjp3zk](https://esrf.vidyocloud.com/join/q0zkRjp3zk)
+# Weekly PaNOSC WP5 VTC: Fridays at 1pm on [https://esrf.zoom.us/j/94346701995?pwd=S215aTd2T2l2Rk9USlVqQ1NXMEJzUT09])
 
 ## 2020-10-16
 ### MS5.2
