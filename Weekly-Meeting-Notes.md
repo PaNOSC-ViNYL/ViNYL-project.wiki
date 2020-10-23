@@ -1,6 +1,30 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+## 2020-10-23
+### MS5.2 issues
+* Must add demo material, ideally videos to our simulation services. ok if services are limited access
+### Annual meeting
+* Mads will give the presentation, please be ready to support him
+
+### Updates
+#### Carsten
+#### Mads
+* got review on mcstas script and created prototype for mcstasscript-libpyvinyl
+#### Aljosa
+* developed plans to access notebooks through oasys, showed quick demo
+#### Juncheng
+* added simex content to ms5.2
+* merged several pull requests in simex
+* will test container with dan
+#### Shervin
+* Dev on openpmd_raytrace_API, subclasses for photon and neutrons
+#### Dan
+* working with juncheng on simex containers
+
+### AoB
+* need user testimonials, references, statements
+* starting mid november, juncheng will participate in the weekly pmc meeting
 
 ## 2020-10-16
 ### MS5.2
@@ -44,7 +68,7 @@ Meeting takes place in zoom. Please contact the repo's maintainer if you want to
 ## 2020-09-11
 * Carsten presents the tasks for next sprint: https://github.com/PaNOSC-ViNYL/ViNYL-project/projects/9
 * The sprint starts on Sept. 14
-* Daily scrum meeting at 9 on https://esrf.zoom.us/j/94346701995?pwd=S215aTd2T2l2Rk9USlVqQ1NXMEJzUT09
+* Daily scrum meeting at 9 on zoom
 
 ## 2020-09-04
 
