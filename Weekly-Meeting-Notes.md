@@ -1,6 +1,24 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+
+## 2020-11-06
+Carsten was absent. Juncheng hosted the meeting.
+
+### Juncheng
+- Updated the demo section of SimEx and docker in the M5.2 report.
+- Will create the SimEx-0.5 release on zenodo. 
+- Will fix the SimEx readthedoc issue next week.
+### Shervin
+- Developing Raytracing openPMD CPP API. openMPD API was forced to follow CPP11, which causes incompatibility with CPP 17/18.
+- It would be nice if Aljosa would test it.
+### Mads
+- Presentation preparation
+- McStats script code is under review.
+- Mads has shared the code developing review policy in his team with us. All the codes should be reviewed before release, and everyone in the team is obligated to review the code. A developer reference documentation attached in the code repository would be helpful for the reviewer who just newly jumps without prior knowledge to catch up. 
+### Dan
+- The affiliation of Dan can be written as CERIC-ERIC
+
 ## 2020-10-23
 ### MS5.2 issues
 * Must add demo material, ideally videos to our simulation services. ok if services are limited access
