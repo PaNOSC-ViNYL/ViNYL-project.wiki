@@ -2,6 +2,27 @@
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2020-11-27
+### Juncheng
+- Updated the message from PMC to provide user stories to WP9
+- Has been working on gromacs calculator for SimEx
+
+### Mads
+- McStas Workshop
+- GPU development for McStas
+- Will provide user feedback
+
+### Aljosa
+- User stories were sent to Nicoletta
+- Wiser software and widget for PaNOSC are under development
+
+### Shervin
+- Python binding of the raytracing data API.
+- camel cpp API  is done. python API will come out soon.
+
+### Dan
+- No news
+
 ## 2020-11-06
 Carsten was absent. Juncheng hosted the meeting.
 
