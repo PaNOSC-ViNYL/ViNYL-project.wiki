@@ -2,6 +2,17 @@
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2020-12-11
+### Shervin
+	- Raytracing API can be installed and tested
+	   - https://github.com/PaNOSC-ViNYL/openPMD_raytrace_API/tree/devel
+### Mads 
+ 	- Catching up the MacStats sprint
+ 	- Clean up
+ 	- Collaborate with Mousume to use McStasscript to simulate the neutron scattering from DFT results
+### Juncheng
+	- Using SimEx in the hydrated molecular SPI simulation as an example
+
 ## 2020-11-27
 ### Juncheng
 - Updated the message from PMC to provide user stories to WP9
