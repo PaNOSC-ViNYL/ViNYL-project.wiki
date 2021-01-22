@@ -1,6 +1,15 @@
-# Weekly PaNOSC WP5 VTC: Fridays at 1pm
+# Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+
+## 2021-01-22
+### Mads
+- Get connections to neutron people in WP5
+### Juncheng
+- Get in touch with Carsten
+### Aljosa
+- Get in touch with Manuel about plans related to task 5.3 and 5.4 and connections with WP4 for D5.4
+
 
 ## 2020-12-11
 ### Shervin
