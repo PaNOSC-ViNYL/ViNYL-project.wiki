@@ -2,6 +2,23 @@
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-02-05
+## Juncheng
+- Working on exporting SimEx detector format in NeXus format with WP4.
+## Mads
+- Review McStasScript. It's close to finishing.
+- Teaching people how to use it within WP8.
+- Detector simulations.
+## Manuel
+- Helping Aljosa with OASYS development
+- Preparing WP8 Oasys teaching material
+- Compile comsyl code in newer HPC cluster
+- Interested in NeXus format 
+## Mousumi & Gergo
+- DFT simulations coupling with McStas
+## Doru
+- Package implementation onto cloud service.
+
 ## 2021-01-22
 ### Mads
 - Get connections to neutron people in WP5
