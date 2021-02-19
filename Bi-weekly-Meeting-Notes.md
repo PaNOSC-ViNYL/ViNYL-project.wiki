@@ -1,6 +1,50 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+## 2021-02-19
+### Intro Stella
+* new postdoc at ess
+### Orga
+* need input from carsten on -> carsten will go through the tasks and present next meeting
+    * clarify databases
+    * 
+### Deliverable 5.4: Release, what is released, role of libpyvinyl
+### MS 5.4: Validate against data for 1..3 science use cases
+### Internal milestones needed
+* role out libpyvinyl version of mcstasscript
+### Updates
+* collab. with wp4:
+    - use nexus format to store diffraction data
+    - needs metadata option in simex calculato
+    - can use virtual dataset function in hdf5
+* scientific projects:
+    - hydrated protein scattering
+### Stella:
+* make videos, can make videos on simulation tools
+### Shervin
+* completed python api for cameo package at ILL
+* tested in Jan.
+* bugfixes going on
+* could be used in jupyter notebook
+* notebooks are so far run locally
+* finished high level API based on openpmd-api for raytracing, could be used by aljosa replacingi his IO widget
+* working on improving simulations of instruments, virtual experiments
+    - scattering component goes at 150kHz, instrument runs faster but wants to avoid MPI. Merging simulations in McStas buggy/misbehaving/unmaintained(?)
+    - need re-use simulation workflow and store results in database to use for similar sims
+* comment from mads: mcstas can only join data for which the splitting is "known".
+### Mousumi
+* using simex and mcstas for scientific case studies
+* generate notebooks
+### Mads
+* mcstas core library was reviewed, revisions now taking plate
+* 3D detectors 
+* requests from ornl, course with dedicated mcstasscript session + course at garching on mcstasscript
+* using nexus by embedding info from other DA packages instead of mantid
+### AoB
+* next meeting in a week (Feb. 26)
+
+### simex
+* use libpyvinyl as umbrella in coming release
 
 ## 2021-02-05
 ### Juncheng
