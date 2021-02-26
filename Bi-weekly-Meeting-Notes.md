@@ -1,6 +1,32 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+
+## 2021-02-26
+Carsten breaks down tasks into the details
+- Tasks into small projects
+	- Task 5.3
+		- The database can be anything storing data, can be a repository
+		- The databse inclues the instrumental information
+		- Add metadata about instrumentation in openpmd format
+		- Carsten will PaNOSC hdf server
+		- Shervin and Mads concered about how detail the description will be
+		- Instrument simulation database
+		- The record of the database is the h5 file of the simulation database
+		- Shervin suggested to have a seperate simulation database and instrumentation database
+	- Task 5.4
+		- Protocaol for comparison of raw simulated to raw experiemtal data
+			- Literature research
+			- 
+		- NOMAD Interface
+		- Jupyter notebooks collections
+			- How to pull data from the simulation database
+	- Timeline
+		- A screenshot of the gunshot timeline would be enough
+- By the next meeting, everyone checks the issues to make it clear and leave comments.
+
+
+
 ## 2021-02-19
 ### Intro Stella
 * new postdoc at ess
