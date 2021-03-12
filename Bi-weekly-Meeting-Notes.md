@@ -2,6 +2,45 @@
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-03-12
+### Milestones and Deliverables.
+- no comments in the gh issues, need more time?
+- most immanent: literature research on best-practice sim-exp comparison and benchmarking
+- jc will take care of the literature research
+### Use case:
+- to be submitted at https://www.panosc.eu/submit-your-use-case/
+- so far one UC from WP5 (simex)
+- candidates:
+    - mousumi/gergo/mads neutron target simulation+mcstas:
+        - 1-2 ucs
+    - use case from the simex user interview
+        - ibrahim said he needs more time, jc will concact him again
+    - McStas on GPU for complex scattering geometries
+- need to identify HPC resources needed to execute the usecases
+    - mousumi/gergo case: 
+    - mcstas capable of gpu processing
+### Individual progress updates.
+#### Juncheng
+* worked on application cases:
+    * detector noise and requirements for "good reconstruction"
+    * anomalous diffraction at spb-sfx
+    * new version of pysingfel (skopy)
+#### Mads
+* had presentation on mcstas and mcstasscript in garching (
+    * McStas 3 / GPU talk: https://www.youtube.com/watch?v=ZQHiLHeI4Tk
+    * Union talk: https://www.youtube.com/watch?v=xDwZ_ryPl5M 
+    * McStasScript talk: https://www.youtube.com/watch?v=jeM2S4ht9hM 
+* teaching material in collab with wp8:
+    * for small angle scattering,  execute with n and ph scattering (simex saxs mode needede)
+    * refractometry with oasys
+* what do we need from wp8?
+* can elearning platform fire up docker containers?
+
+####  Mousumi/Gergo
+* working on target simulations and flunshing on the mcstas sims
+### AOB
+- next meeting in 14 days 
+
 ## 2021-02-26
 Carsten breaks down tasks into the details
 - Tasks into small projects
