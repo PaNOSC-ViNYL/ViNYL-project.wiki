@@ -1,6 +1,20 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+## 2021-03-26
+### Tasks:
+* Carsten assigned people to issues. Please review and provide comments and ideas.
+* Database discussion: make 2 databases, Aljosa takes the lead on instrument database
+### Use cases:
+* So far 4 use cases submitted: 3x CERIC, 1x EuXFEL
+* ELI/ESS use case?
+* CFEL use case?
+### Project dashboard:
+* https://github.com/panosc-eu/panosc/wiki/Work-Packages-dashboards#wp5--virtual-neutron-and-x-ray-laboratory-vinyl
+* Very sparse at the moment. 
+* Comsyl: ESRF is working on it (-> Manolo update?)
+* Oasys: Can it be accessed as a web / remote desktop service? (-> Aljosa)
+### RI updates:
 
 ## 2021-03-12
 ### Milestones and Deliverables.
