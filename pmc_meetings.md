@@ -1,5 +1,7 @@
 # PaNOSC - PMC Meetings - Action items for WP5
 
+## 2021-04-14
+* Starting next PMC meeting we will analyse each WP's status in detail.
 ## 2021-03-03
 ### WP5 report
 * got overview, work progresses, in particular in McStas script
