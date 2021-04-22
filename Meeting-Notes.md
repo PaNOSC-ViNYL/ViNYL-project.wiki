@@ -1,6 +1,14 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
+
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+
+## 2021-04-22
+#### Aljosa
+- Task 5.4, talked with Manuel build the beamline repository of beamlines
+- Build up Cloud service within ceric partners
+
+
 ## 2021-03-26
 ### Tasks:
 * Carsten assigned people to issues. Please review and provide comments and ideas.
