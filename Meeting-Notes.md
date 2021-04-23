@@ -1,12 +1,46 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
-
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+## 2021-04-23
+### Literature survey: Best practise procedures for benchmarking exp to sim
+* Little returns on keyword search
+* most for 1d, 2d data
+* higher dimensional datasets ofter refer to ML, mathematically quite involved
+* case MD simulation: correlation analysis
+* pearson correlation coefficient (in N dimensions)
+* discrepancy metric
+* R factor
+* cosine similarity = pearson coeff
+* paper Loudin (2003): discriminant function
+* how to treat noise: noise is a parameter in the simulation, simple metrics like chi2 may be used 
+* process the sim data through the same pipeline as experimental data, are differences relevant or not
+* sim data must be in nexus file to allow applying the same pipeline
+* compile relevant list of variables of distributions, examples, how to do it in python.
+* noise: need multiple cases and do ML analysis
+* juncheng will generate data for SPI case (until meeting in 4 weeks) and upload the presentation
 
-## 2021-04-22
-#### Aljosa
-- Task 5.4, talked with Manuel build the beamline repository of beamlines
-- Build up Cloud service within ceric partners
+### progress updates
+#### Juncheng
+* implement new pysingfel
+    - simex wrapper
+    - 
+#### Gergely
+* turn presentation into paper form and share in group within days
+* use cases in prep
+
+#### Stella
+* can we use use case material as a course?
+->  Gergely: yes, can be used in course material.
+* looking at making a sample for mcstas (skyrmions)
+* training for oasys: oasys courses are available online (workspace + pdf document)
+
+#### Shervin
+* converting mcstas output in ML understandable output (numpy)
+    - mcstas for beamline sim, train DNN as virtual source to yield beam at a given point
+    - input: neutron at starting point
+
+* simex-lite: diffraction data apis, calculator for detector noise to answer effect on orientation and phase retrieval
+* 
 
 
 ## 2021-03-26
