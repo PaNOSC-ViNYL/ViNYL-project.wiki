@@ -1,5 +1,11 @@
 # PaNOSC - PMC Meetings - Action items for WP5
-
+## 2021-04-28
+### New project officer
+* Andy and Jordi will meet her for informal chat
+### EOSC Future
+* Rudolph reports on progress
+### WP4 review
+* simulations: diverse plans across all sites, mainly ESRF, CERIC, XFEL, ESS
 ## 2021-04-14
 * Starting next PMC meeting we will analyse each WP's status in detail.
 ## 2021-03-03
