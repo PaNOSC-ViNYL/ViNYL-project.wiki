@@ -1,6 +1,37 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+## 2021-05-07
+### ESS:
+* progress in e-learning
+* notebook with widgets to launch simulation, would be great for simex, too
+* notebook launched from moodle, runs in jupyter hub using federated moodle login.
+* oasys school material: contacted r. celeste, may get involved in dev. oasys learning content.
+### CERIC (aljosa)
+* working on remote workspaces (documented instrument "database"). make findable: text file holds metadata
+* will then populate workspace repositories
+* envolved more and more partners, won ocre reward for cloud computing resources, budapest neutron center wants to run mcstas
+### ELI (Mousumi, Gergely)
+* 1 use case ready to be submitted
+* will share manuscript in following days
+* analysis protocol as another use case
+### XFEL (Juncheng)
+* use case for serial crystallography and jungfrau detector
+* combines simex with extragreom package
+* simulations are for xfel, not for the partially coherent esrf beam:
+    * can maybe use comsyl webservice
+    * to consider if qualitative differences are to be expected
+* simex-lite:
+    * IO: use ASE as example/template
+        * have to specialize IO for each data type (diffr, beam, target)
+        * Thomas suggests contacting ESS people to align IO efforts
+    * exporting to nexus is also ongoing (with yuri from wp3).
+    * github: panosc-nexus/demo
+### Thomas Holm Rod: EU call for digital twins: links to wp5: LEAPS/LENS: 
+  * seems not well coordinated among centers and with panosc
+  * Juncheng will represent simex at leaps meeting
+  * THR made use case involving WP5: https://www.panosc.eu/use-cases/panosc-use-case-17-reusing-data-for-validation-of-force-fields/ 
+
 ## 2021-04-23
 ### Literature survey: Best practise procedures for benchmarking exp to sim
 * Little returns on keyword search
