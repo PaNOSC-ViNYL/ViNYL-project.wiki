@@ -1,6 +1,40 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+## 2021-05-21
+### Exp-Sim Comparison
+* Shervin presents a draft document:
+    * use NLL minimization principle with Poissonian distribution
+    * this is more robust than chi-squared (which corresponds to normal distribution of counts)
+    * need a few concrete examples
+    * noise can be added post
+    * sim data should have ~10x more events to mimic a continuous distribution (compared to the noisy exp. data)
+    * can we subtract simulation from data -> amounts to chi-square
+    * discuss some use cases -> work in a jupyter notebook
+### Updates
+#### Mads
+* submitted use case on using e-learning platform about presenting software in jupyter notebook (not online yet)
+* presented in internal talk at ESS
+
+#### Aljosa
+* busy with coordination at ceric (dan webster left)
+* expect to be more productive in 2 weeks again
+
+#### ELI (Mousumi, Gergely)
+* submitted use cases
+* analysed data and simulations
+* 2nd use case in preparation
+
+#### Juncheng
+* implement extra-geom in simex-lite
+
+#### Thomas Rod
+* digital twin proposal ongoing
+* discussion on cpu resources for elearning
+* test compute setup (students to run simulations)
+* cloud resources (any parallelism including gpu)
+* e.g. make workshop, run as pilot project
+
 ## 2021-05-07
 ### ESS:
 * progress in e-learning
