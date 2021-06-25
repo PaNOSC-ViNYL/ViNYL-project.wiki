@@ -1,6 +1,93 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
+
 Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+
+## 2021-06-25
+### Juncheng
+* nexus format
+* yuri will leave euxfel
+* exporting will only support agipd
+* plan was to support arbitrary detectors using crystfel format detector geom through extra-geom
+* also thomas kluyver leaving wp4
+* digital twins:
+    * one wp for engineering
+    * accelerator, propagation
+    * experiments -> pmi, signal generation, detector response
+    * scientific problems -> use platform to solve problems
+    * scalability
+    * digital twins call different from panosc scope (extend tools instead of exposing them)
+    * link to experiment
+    * material science:
+        * can we do 4d scattering (kk, w) -> not doable at the momenet
+        * centralized file format (cif files)
+## Mads
+* collaborating with wp8, developing new courses
+* made issue in vinyl gh -> needs action by carsten and/or juncheng:
+    * saxs doable
+    * others need more work
+    * reflectometry: maybe reuse mohammad's thesis project
+* review of widgets and cryostat builder in progress
+
+## Shervin
+* preparing machine for demo
+* can give it in next meeting, using nomad for daq and simulations
+* new release of cameo (communitation between server, gui, mcstas sim.)
+* worked with stella on data comparison protocol -> needs review and data/sim as written example
+* document is on https://www.overleaf.com/project/60a7a2277f13716b96b17d55 
+ 
+## Andy:
+* procure commercial cloud resources
+* who needs resources and how many
+* use usecases as bottom line estimates
+* not sure if any hpc resources will be used (shervin)
+* initially 15000 euros -> already substantial
+* mousumi expresses interest -> amsterdam modeling suite -> tddft
+* hdf5 workshop -> 
+
+## Mousumi/Gergy
+
+## 2021-06-11
+### WP8 training material
+* Mads will add gh issues to our central project, Carsten will then assign
+
+### Updates
+#### XFEL
+* Juncheng on night shifts so not much done
+* exporting simex data to nexus (collab. with yuri from wp3)
+* final (observable) data is going to nexus format
+
+#### ELI
+* continued on diamond project
+* description of potential in simex
+    * not clear what the potentials are needed for but mousumi will make that clearer
+* 
+#### Mads
+* involved in experiment
+* tool section in mcstasscript (setting up,...)
+    * cryostat builder
+* talk at st. petersburg neutron source
+* testing for gui
+* instrument repo:
+    * let's use the vinyl gh project
+
+#### Stella
+* updated panlearning website
+
+#### Teo
+
+#### Aljosa
+* remote oasys workspace repo
+* currently chooser is a widget in oasys, could also be moved to greeter or tools
+* do we have consensus to use json (ok for simex or mcstas?)
+* suggested to make a dedicated "mini workshop" in the following weeks.
+* will shift internal milestone to end october and have a workshop after summer break
+#### Shervin
+* preparing for demo
+* working on document for sim-exp comparison
+    * would be great to have a concrete case
+    * juncheng will provide a notebook once nexus writer is ready
+* openpmd: needs testing feedback
 ## 2021-05-21
 ### Exp-Sim Comparison
 * Shervin presents a draft document:
