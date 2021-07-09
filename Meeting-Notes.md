@@ -1,7 +1,20 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
 
-Meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
+
+## 2021-07-09
+Attendees: Juncheng, Shervin, Mads, Mousumi, Gergo, Aljosa.
+- Shervin discussing the instrument repository
+	- Mousuimi: troubleshooting pages are important for users.
+		- Jun: That goes into the API repository
+	- CI workflow to check if the repository is updated
+		- Can be run under with a container
+	- Split the issues into different categories
+	- We agree that this task is important for the success of this project since it's where things get converged.
+- Gergo wants to have fewer constraints for the parameters.
+	- The constraints are controlled by the list of limits of parameters.
+	- The recommended way to do it is to have a copy of the new instrument and change the parameter.
 
 ## 2021-06-25
 ### Juncheng
