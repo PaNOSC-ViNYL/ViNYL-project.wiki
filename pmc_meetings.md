@@ -1,4 +1,20 @@
 # PaNOSC - PMC Meetings - Action items for WP5
+## 2021-07-21
+* Review expands dashboard on connection panosc-expands wp's https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Mapping-ExPaNDS-and-PaNOSC-activities 
+* WP5 review will happen on September 1st
+* WP8 D8.1 delayed, any update from Mads, Stella, or Thomas?
+* review/complete commitment document (see andy's email dated 2021-07-14)
+* complete/edit WP5 dashboard
+* Annual expands + panosc meeting: October 26-28 @ PSI:
+    * will have session on use cases, think about which ones from WP5 are good to present
+    * think about good scientists-presenters to invite as speakers
+    * demo for simulation service / together with e-learning / data analysis
+    * more use cases needed
+    * wp6 has a milestone on reporting services out of panosc. what is there in wp5?
+    -> is there a portal prototype? review it to figure out how vinyl can be ported
+* Annual report due 2021-11-30
+* mid term report (approx due Jan. 1st 2022)
+* Resource requirements for cloud computing, hpc resources?
 ## 2021-04-28
 ### New project officer
 * Andy and Jordi will meet her for informal chat
