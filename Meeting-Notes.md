@@ -3,6 +3,30 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-07-23
+
+Attendees: Juncheng, Shervin, Aljosa and Stella
+
+1. Looking at the instrument parameter object
+2. Serialize .json
+	- Full representation of the instrument class
+	- Save the actual values
+
+Conclusion:
+	- Jun and Shervin agree on saving actual values
+	- To track the changes of the internal parameters when comparing them.
+	- Most data in neutron and photon facilities are in 2D.
+
+What to do next:
+ 	- load: to execute the python file.
+ 	- diff: track the changes of the internal variables
+ 		- A diff function to do the job.
+	- Have a set_parameters() method in libpyvinyl
+	- Reuse the unchanged data between Calculators
+
+Consider an openPMD data API dealing with the data object.
+	- save->data->format 
+
 ## 2021-07-09
 Attendees: Juncheng, Shervin, Mads, Mousumi, Gergo, Aljosa.
 - Shervin discussing the instrument repository
