@@ -3,6 +3,50 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-08-06
+### Updates
+#### Carsten
+* first jupyter notebook for e-learning project: diffraction from a wire
+* asked for feedback
+* paper reviewing
+* try help solve an issue with wpg beamlines for juncheng
+
+#### Juncheng
+* creating jupyter notebooks and scripts for e-learning platform and for instrument database (shervin)
+* propagated wf looks wrong, beamline and prop. parameters have to be adjusted for 
+* opened PR for abstract parameters class for mcstasscritp, needs review
+
+#### Shervin
+* on vacation
+* thought about input/importing instrument description, use 'import' keyword, pushed to branch
+
+#### Aljosa
+* demo on downloading oasys workspaces from repository
+* directly opening dl'ed workspace would overwrite current workspace, also not possible to do from within widget
+* solution: 
+  - widget acts as a repo browser
+  - provides workspace links
+  - select dir where to save it
+  - then open via File->Open
+  - could not contribute too much to ongoing discussion on instrument database
+  - .ows files contain discription. can also split into two, this way user can preload. this is what the widget does
+
+#### Doru (ELI)
+* ELI summerschool on computing w
+
+#### Stella
+* Presentation on e-learning platform
+* howto add jupyter notebook/containers to the platform
+* can contribute own docker containers
+* needs manual intervention by stella and ess staff (platform learning export and service provider)á
+* should try with simex container and simple diffraction notebook(s)
+## AoB
+* WP5 review on Sept 1st:
+    * need summary slides from each WP5 funded participant
+    * highlight how activities address our workplan (
+* call for eosc future participants: https://eosc-portal.eu/call-researchers-shape-eosc-future-solutions?utm_source=Email&utm_medium=Email&utm_campaign=Consortium-mail&utm_content=User-Group-1
+* 
+
 ## 2021-07-23
 
 Attendees: Juncheng, Shervin, Aljosa and Stella
