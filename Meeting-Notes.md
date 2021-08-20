@@ -3,6 +3,26 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-08-20
+### Updates
+#### Carsten
+#### Juncheng
+* asks Mads to code-review the libpyvinyl parameters class
+* then shervin can finalize
+* paper published, suggest to also publish the code material
+#### Mads
+* behind schedule implementing nomad into mcstassscript
+* looked into parameter class, ok with overall architecture
+* anything to prep for annual meeting?
+* working on bug reports on mcstasscript 
+
+#### Stella
+* docker image for simex starts in own jupyter service
+* have to modifiy this so jupyter containers can pull in the simex
+
+#### Teo (ELI)
+* Mousumi will have presentation in ELI summerschool
+
 ## 2021-08-06
 ### Updates
 #### Carsten
