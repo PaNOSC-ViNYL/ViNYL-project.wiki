@@ -3,6 +3,36 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-09-03
+Jun, Shervin, Mads, Mousumi, Gergely, Aljosa, Fabio, Doro
+
+Shervin asked Fabio questions about WP4:
+- Fabio explained WP4 is doing.
+- Analyze software available in EuXFEL
+- Data access
+- Software catalog 
+	- Integrate simulation software there
+- Simulation and experiment comparison
+
+Mousumi
+ - Summer school was successful.
+ - Will discuss using SimEx for material science next week
+
+Aljosa
+ - He is going to present the OASYS gadget for reading and saving instrument setup.
+
+Juncheng
+ - Instrument class pull request
+ - Pan-learning script development
+
+ Shervin
+ - API for openPMD raytracing
+ - Maybe Aljosa can submit an openPMD standard pull request?
+
+Mads
+ - Master parameters pull request
+ - NOMAD integration
+
 ## 2021-08-20
 ### Updates
 #### Carsten
