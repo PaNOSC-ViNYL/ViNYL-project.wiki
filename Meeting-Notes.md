@@ -3,6 +3,42 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-09-17
+### Oasys developments (Aljosa)
+* Linked to deliverable D5.?
+* Panosc toolbox in Oasys:
+    * openpmd IO
+    * remote ows repository
+* Repo can be github, ftp, http. Link should be to a json file containing ows files
+* currently ows cannot be opened directly, instead opens from locally downloaded file
+* json file in github repo
+* -> metadata should contain some info on purpose, typical scientific use cases
+* paths in json are absolute, makes transfer of repo hard
+* questions:
+    * version compatibility with binary ows files
+    * updates in gui will lead to breaking ows files
+    * committing to repo -> upload
+    * ows is xml with a pickle inside, so can extract information. could store version 
+### Shervin: Timeline of project deliverables
+### Mads:
+* How are parameters used in simex, consistency checking could be done
+* suggestion: calculator knows about needed parameters, inform user about these
+* can then move parameters checking into calculator
+* Juncheng will start an issue on github and start discussion there
+* new issue on nomad integration, carsten to take a look
+* mads will be on reduced working hours for a couple of months (until dec.)
+* adaption to new pyvinyl version will have to wait, not mature enough
+
+### Juncheng
+* libpyvinyl development: needed for simex lite. pending PR for instrument class -> carsten
+* travis not running -> maybe switch to github 
+  
+### Stella
+* needs simex docker image 
+* existing image has no jupyter https://hub.docker.com/r/trnielsen/jhub_py38_ikon21_nb
+* need image that already has jupyter 
+
+
 ## 2021-09-03
 Jun, Shervin, Mads, Mousumi, Gergely, Aljosa, Fabio, Doro
 
