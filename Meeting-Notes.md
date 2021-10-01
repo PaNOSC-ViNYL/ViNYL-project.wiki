@@ -3,6 +3,49 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-10-01
+### Symposium
+* Presentation by Mousumi (and Shervin?)
+* No dedicated WP sessions -> should instead schedule a sprint. Mads available this year -> likely in Dec.
+* 
+
+### Tasks and schedule
+* Shervin's gantt chart: https://panosc-vinyl.github.io/tools/
+* Added issues for Cloud deployment, nomad-connector
+* TODO: All contributors review resource allocation graph
+
+### simex container
+* carsten send docker image id to stella
+
+### Stella
+* preparing for ikon py workshop (inkind contributions to ess)
+
+### Juncheng
+* merged instrument class into master branch of pyvinyl, can make release on pypi
+* asks shervin to review gh issues re instrument db
+* needs feedback for calculator classes -> carsten, shervin
+
+### Aljosa
+* busy with tender process for ocre cloud resource, tending towards amazon or exascale
+* oasys will be deployed on these resources, access similar to visa
+* elettra (ceric-eric) will deploy invinio based zenodo like data repo
+
+### Shervin
+* looked into paper by mousumi and provided feedback
+* writing sim-vs-sim section
+* improving openpmd c++ api doc and CI (travis)
+* now testing
+* component not compatible with mcstas3, looking into that
+
+### Gergely
+* open day at eli, preparing poster
+    * panosc, use case
+* had issues with software, figured these out
+*
+
+### AoB
+* would be great to have presentation from Fabio and/or Andy at next meeting
+
 ## 2021-09-17
 ### Oasys developments (Aljosa)
 * Linked to deliverable D5.?
@@ -1426,3 +1469,37 @@ We have organised the First Oasys School at ESRF (14-16 May 2019) counting with 
 #### PaNOSC management (Andy)
 
     - Andy noted from the discussion that WP5 will indeed produce data and that the data management plan will have to be updated accordingly.
+    -
+    
+## 2020-04-06
+   • Zsolt, Aljosa, Juncheng, Andy, Thomas Rod, CFG
+   introduction andrea
+   short intro of all participants to meet shervin and andrea
+   esrf task: make oasys a web service, already done in ceric-eric
+   shervin: integrate ill analysis software with mcstass
+   zsolt email
+   thomas: 
+   andy: need resources? mousumi got access to cloud resource panosc
+   wp6 meets this week: discuss needs for resources, have 500M Euro
+   mads → get slack channel for the sprint
+   review meeting: who presents? 2pm meeting on wednesay
+   juncheng: in contact with aljosa re oasys
+            check pmi diag scripts from s2e
+            gaussian 
+
+
+    
+   
+## 2020-03-30
+introduction Shervin (ILL)
+   • HE Physics
+   • Detectors, DA (procesing, reducing)
+   • Higgs research
+   • broad software skills
+   • experience in simulations (CMS) on data analysis side
+
+discussion on workshop format
+   • suggestion on sprint taken up positively
+   • paolo: should still postpone the workshop
+
+carsten presents tasks for the workshop
