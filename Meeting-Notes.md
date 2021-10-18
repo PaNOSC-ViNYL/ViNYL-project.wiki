@@ -3,6 +3,54 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-10-15
+### Presentation WP4 (Fabio)
+* Fabio in charge since April
+* h5web visualization of h5 files, also as jlab plugin
+* fid nmr viewer
+     * available for public? is one use case and still under dev but alpha release available
+* extra-data, extra-geom
+* extra-xwiz: crystfel wrapper and workflow manager: from euxfel-h5 data to protein structure
+* euxfel2nexus (wip)
+    * reformat or wrapped -> no transformation, virtual datasets (since hdf5-1.10), metadata added which makes it nexus
+* pan portal:
+    * historical idea: unified service with search api, jupyter, VMs -> RDP or jupyter
+    * microservices
+    * production service in operation at ill: visa
+    * modification to port for general audience:
+        *  visa kept as is, deployed at RIs
+        * for pan users: redirection to existing services after search api result
+
+    
+### Presentation WP5 (Carsten)
+* how cameo is accessed: can be through visa or remote desktop
+* karabo: allows remote read-only access
+* how can we get simulation data into data analysis
+* deployment of visa: desy openstack instance
+* data provided via nfs mount
+* software into visa:
+    * ill has one big visa image
+    * cvnfs mounts
+    * don't have one general platform but site specific installations, run locally at site
+    * additionally: federated instance hosted by egi (future)
+    -> have to deploy simulations into RI's site installation of VISA
+    * maybe common simulation data api to produce the right simulation file
+    * at euxfel: metadata sources spread, standardization is now being addressed
+* how to overcome nexus differences, have to simulate data in exactly the nexus format used at RI
+### Manolo and Juan involvement in WP5
+
+* want to strength activities in WP5, esrf so far underrepresented
+* juan: runs oasys simulations
+* align activities with panosc
+* contributions:
+     * include current oasys calculations (upload workspaces and scripts to workspace repo)
+     * wofry 1d (wave propagation in wiser style but 1D and specialized for lenses and undulator sources)
+     * support "any" crystal structure
+     * shadow4 -> move all raytracing code to python
+     * use libpyvinyl 
+     * containerize comsyl (complex dependencies)
+     * oasys school 
+     
 ## 2021-10-01
 ### Symposium
 * Presentation by Mousumi (and Shervin?)
@@ -169,13 +217,6 @@ Mads
 * can contribute own docker containers
 * needs manual intervention by stella and ess staff (platform learning export and service provider)á
 * should try with simex container and simple diffraction notebook(s)
-## AoB
-* WP5 review on Sept 1st:
-    * need summary slides from each WP5 funded participant
-    * highlight how activities address our workplan (
-* call for eosc future participants: https://eosc-portal.eu/call-researchers-shape-eosc-future-solutions?utm_source=Email&utm_medium=Email&utm_campaign=Consortium-mail&utm_content=User-Group-1
-* 
-
 ## 2021-07-23
 
 Attendees: Juncheng, Shervin, Aljosa and Stella
@@ -231,7 +272,21 @@ Attendees: Juncheng, Shervin, Mads, Mousumi, Gergo, Aljosa.
     * material science:
         * can we do 4d scattering (kk, w) -> not doable at the momenet
         * centralized file format (cif files)
-## Mads
+### Shervin
+* preparing machine for demo
+* can give it in next meeting, using nomad for daq and simulations
+* new release of cameo (communitation between server, gui, mcstas sim.)
+* worked with stella on data comparison protocol -> needs review and data/sim as written example
+* document is on https://www.overleaf.com/project/60a7a2277f13716b96b17d55 
+ 
+### AoB
+* WP5 review on Sept 1st:
+    * need summary slides from each WP5 funded participant
+    * highlight how activities address our workplan (
+* call for eosc future participants: https://eosc-portal.eu/call-researchers-shape-eosc-future-solutions?utm_source=Email&utm_medium=Email&utm_campaign=Consortium-mail&utm_content=User-Group-1
+* 
+
+### Mads
 * collaborating with wp8, developing new courses
 * made issue in vinyl gh -> needs action by carsten and/or juncheng:
     * saxs doable
@@ -239,14 +294,7 @@ Attendees: Juncheng, Shervin, Mads, Mousumi, Gergo, Aljosa.
     * reflectometry: maybe reuse mohammad's thesis project
 * review of widgets and cryostat builder in progress
 
-## Shervin
-* preparing machine for demo
-* can give it in next meeting, using nomad for daq and simulations
-* new release of cameo (communitation between server, gui, mcstas sim.)
-* worked with stella on data comparison protocol -> needs review and data/sim as written example
-* document is on https://www.overleaf.com/project/60a7a2277f13716b96b17d55 
- 
-## Andy:
+### Andy:
 * procure commercial cloud resources
 * who needs resources and how many
 * use usecases as bottom line estimates
@@ -255,7 +303,7 @@ Attendees: Juncheng, Shervin, Mads, Mousumi, Gergo, Aljosa.
 * mousumi expresses interest -> amsterdam modeling suite -> tddft
 * hdf5 workshop -> 
 
-## Mousumi/Gergy
+### Mousumi/Gergy
 
 ## 2021-06-11
 ### WP8 training material
