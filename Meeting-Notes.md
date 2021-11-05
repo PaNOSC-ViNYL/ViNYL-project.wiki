@@ -3,6 +3,25 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-11-04
+### Meeting with Liuba Samoylova (EuXFEL), Jun, Carsten on XFEL Wavefront simulation web service
+ WPG simDB working points
+  * SASE1
+  * SPB-SFX
+  * KB microfocus and nanofocus
+  * CRL also possible
+  * best for hard x-ray beamlines and
+    * sase2: monochromator for MID and HED
+    * delay line (SASE3)
+  * photon Energy: 4.96, 9.0, 12.0
+  * at focus: full wpg script
+  * at KB aperture: provide data
+  * distortion in optical tunnel
+  * liuba provides script from RB's paper in gh repo
+    * has not misalignment option
+  * Adrian's student could do the hard work (comes from optics background in Paganin's gang)
+  * next meeting at 2 on nov. 19
+ 
 ## 2021-10-15
 ### Presentation WP4 (Fabio)
 * Fabio in charge since April
