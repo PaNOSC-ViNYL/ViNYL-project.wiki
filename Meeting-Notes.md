@@ -3,6 +3,25 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-11-13
+### Wout de-Nolf: EwokS -> ESRF Workflow management system
+* workflow = directed graph (cyclic/acyclic)
+* abstract, not another wms
+* pypushflow supports cyclic graphs
+#### ewoksweb: passarelli - oasys like web based wms
+* mongodb backend
+* ? can import ows?
+* ? how data stored? object storage? -> can pass data in memory, final data goes to disk. 
+* ? can we execute oasys workflows on the web (with ewoksweb)?
+* ? setup on existing infrastructure?
+* ?(juncheng) dask execution on dask? -> not sure
+* ?(juncheng) task dependencies: automatically taken care of by the wms
+* ?(mads) how can infinite loops be avoided? 
+    * logic of the graph is up to the user
+    * needs a fork at one of the looped nodes
+* dependencies: e.g. conda suffices to organize dependencies, install ewoks into that conda environment
+
+
 ## 2021-11-04
 ### Meeting with Liuba Samoylova (EuXFEL), Jun, Carsten on XFEL Wavefront simulation web service
  WPG simDB working points
