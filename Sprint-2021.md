@@ -1,5 +1,5 @@
 # 2021-12-01
-## 9 o'clock scrum meeting 
+## 9AM scrum meeting 
 * Jun: starts on implementing libpyvinyl
 * Aljosa: needs discussion with Manuel and Juan
 * Manuel: needs input from libpyvinyl developers -> best would be to have this soon: today 2:30pm
