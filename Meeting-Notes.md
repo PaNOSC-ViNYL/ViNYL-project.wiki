@@ -3,6 +3,22 @@
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
+## 2021-11-19
+### Feedback on ewoks
+* Carsten: quite useful since so generic
+* Aljosa: probably still quite premature, may not be ripe for us right now, maybe CWL better solution
+* Mads: prefers scripting the entire simulation workflow
+* Manuel: generic system, still quite young stage, orange much more mature. intermediate solution: use workflow to create py script, then continue editing the script manually
+* juncheng: simex lacks mpi script "creation", maybe this is an opportunity
+
+### Sprint:
+* starts: Dec. 1st, until Dec. 14
+* tasks organized in github project at  https://github.com/PaNOSC-ViNYL/ViNYL-project/projects/10
+* openpmd alignment with instrument database
+* 
+
+
+## 
 ## 2021-11-13
 ### Wout de-Nolf: EwokS -> ESRF Workflow management system
 * workflow = directed graph (cyclic/acyclic)
