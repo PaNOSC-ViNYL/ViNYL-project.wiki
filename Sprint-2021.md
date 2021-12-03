@@ -1,3 +1,43 @@
+# 2021-12-03
+## Morning scrum
+### Manuel
+* will review data class and be in the meeting at 2:30 ()
+### Juan
+* cont. working on heat transport
+### Mads
+* pyvinyl deps into mcstasscript. parameter class now based on lpv. works
+* container class for organizing parameters works but needs access to hidden attributes, so needs more accessor methods
+* unittests work
+* ordered dict (done by shervin) has a PR.
+* value is a property now.
+* will continue experimenting with main objects
+* manuel asks for naming conventions to streamline naming, deferred to future for now
+* will think about IO in data class
+
+### Shervin
+* looked into Mads' PR and rebased his branch on that
+* submitted PR 28, reviewers are Mads, Jun, Carsten
+* uses black to control code formatting -> can use git hook
+* looked at data class
+* followed submission of raytracing submission to openpmd
+* started refactoring parameter classes to comply 
+* will stop working on libpyvinyl and wait for changes and data class
+* needs review of cpp raytracing openpmd api -> carsten will do it early next week
+
+### Juncheng
+* worked on data base class
+* in data-api branch
+* example ready
+* needs to be reviewed, suggests meeting at 2:30pm to further discussion with manuel, shervin, carsten
+* vinyl package should include all sim software and libpyvinyl
+
+### Carsten
+* put rtd link to readme and proj. description
+* clean up dev branches
+* issue with CI: 3.10 is interpreted as 3.1
+* review data class, be in meeting
+* shervin suggests 
+* suggest to use pint for units
 # 2021-12-02
 ## Morning scrum
 ### Mads
