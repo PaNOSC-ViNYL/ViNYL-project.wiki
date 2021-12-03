@@ -36,7 +36,6 @@
 * clean up dev branches
 * issue with CI: 3.10 is interpreted as 3.1
 * review data class, be in meeting
-* shervin suggests 
 * suggest to use pint for units
 # 2021-12-02
 ## Morning scrum
