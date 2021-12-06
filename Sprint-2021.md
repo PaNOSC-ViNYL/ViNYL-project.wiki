@@ -1,3 +1,35 @@
+# 2021-12-06 (Santa Claus)
+## Juncheng
+* needs help with designing the data class
+     * will continue discussion in gh issues https://github.com/PaNOSC-ViNYL/libpyvinyl/issues/26
+     * meet tomorrow morning with all involved
+## Shervin
+* will follow PRs and provide comments
+* code formatting issues, incompatibilities between packages 
+* can documentation for develop branch be built locally or checked on readthedocs
+* needs feedback from Mads.
+* will look into raytracing api again
+
+## Mads
+* will look through PRs and look into using Calculator class in mcstasscript
+* PR got merged maybe prematurely, this happened due to replacing old develop branch
+
+## Gergo
+
+## Manuel
+* not much to add, will contribute to lpv discussion
+* will adjust shadow calculator as soon as it matures
+* shervin suggests starting that already to see requirements
+
+## Juan
+* cont. on heat load work
+* take a look at oasys docs
+
+## Aljosa
+* almost finished local docker container
+* will put new repo recipe and image into new repo and make ready for testing by Manuel
+* will proceed with xpra container and take part in technical meeting on wednesday
+
 # 2021-12-03
 ## Morning scrum
 ### Manuel
