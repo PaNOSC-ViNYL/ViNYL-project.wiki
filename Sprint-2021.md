@@ -1,3 +1,38 @@
+# 2021-12-07
+## Juncheng
+* Worked on dataclass including discussion with Carsten
+* Meeting on data class today, 10:30
+* Will continue work on the data class
+
+## Shervin
+* Read comments on Numpy pull request and updated accordingly
+* Studied how the pint package works for units (nice, but a bigger change)
+* Question for group: Parameters are physical properties (integers, floats, ...), but it does work for objects
+    * Mads: Unit could be optional, if a pint object is given as unit, do unit checks otherwise not
+    * Gregely: Should be consistent, don't have a string sometimes and pint object some times
+    * Shervin: Would prefer some flexibility over consistency, but hears that consistency is important
+    * Manuel: Useful to have option of putting other kinds of objects into parameter objects! Requirements, (== , <= required)
+
+## Mads
+* Reviewed Shervins Numpy branch
+* Looked at Junchengs Data class
+* Figuring out how the Calculator class is best used in McStasScript
+
+## Gergo
+* Could not access ELI from home, WFH setup now ready
+
+## Manuel
+* Working in the scripting application
+* New project in shadow3 with libpyvinyl bindings, practically working
+
+## Juan
+* Working with Manuel on the scripts
+* Reviewing material for Oasys school
+
+## Aljosa
+* Trouble with Docker container, probably permissions, will most likely be finished today
+
+
 # 2021-12-06 (Santa Claus)
 ## Juncheng
 * needs help with designing the data class
