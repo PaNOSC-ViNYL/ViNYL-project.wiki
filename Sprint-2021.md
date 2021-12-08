@@ -1,3 +1,30 @@
+# 2021-12-08
+## Shervin
+* finalized numpy support for parameters, review needed -> carsten, juncheng
+* will look at pint module and implement units in lpv
+## Mads
+* played with lpv.parameters and calculator in mcstasscript
+* discussion on data class
+## Juncheng
+* meeting with shervin and mads
+* needs feedback from carsten
+* howto return data from calculator -> carsten's feedback needed
+* will create more examples
+* continue discussion with shervin and mads
+
+## Gergo
+* fixed computer setup issues
+* would like to meet with juncheng to clarify questions on simex data
+* clarification about which simex branch to use?
+* diffraction paper: various things to discuss with Mads first including which instrument to use
+
+## Carsten
+* review
+
+## Manuel, Juan
+* continue discussion on lpv, Juan working on heat load project
+
+
 # 2021-12-07
 ## Juncheng
 * Worked on dataclass including discussion with Carsten
