@@ -1,3 +1,45 @@
+# 2021-12-09
+## Morning sprint
+### Carsten
+* review work
+* available for discussion and review, wants to get back to wavefront props
+### Shervin
+* looks into pint, astropy too heavy
+* pint needs en/decoder for serialization (transforms quantity into string)
+* mixture of random object plus quantity not supported, problems with `is_legal()`
+* suggests to add notes to dev. documentation
+* json_tricks makes it easy to add en/decoders
+* type hints -> used in some places. -> add task (Mads)
+* pytest vs. unittests, will look more into
+
+### Mads
+* mcstasscript works with basecalculator object
+* not entirely happy about prepare_run method
+* implemented iterators into parameters class, added examples
+* board is not up to date
+* hoping to get to instrument database
+
+### Juncheng
+* Data class
+* Will push to branch (PR)
+
+### Juan
+* Working on scripts, advancing ok, demo on Tuesday
+
+### Manuel
+* nothing to add
+
+### Aljosa
+* was on vacation
+* solved issues with "local" docker
+* will touch "remote" docker
+
+### Gergo
+* received input from Mads
+* would like to discuss with Juncheng to figure out data 
+* will prepare draft on simex
+
+
 # 2021-12-08
 ## Shervin
 * finalized numpy support for parameters, review needed -> carsten, juncheng
