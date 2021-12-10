@@ -1,3 +1,29 @@
+# 2021-12-10
+## Morning sprint
+### Carsten
+* continue reviews as possible
+### Aljsoa
+* docker issues solved
+* now testing on different hardware
+* can pull from dockerhub and run locally
+* no performance checks so far but no drastic effects expected. will look into this as well -> add to gh issue
+* Manuel is interested in testing 
+### Shervin
+* pint integration, unittests gave errors, most solved, will continue that
+### Gergo
+* met juncheng, had to work on other issues
+
+### Mads
+* Tested lpv.parameters, seeked opinions on interface design, PR implementing is ready for review
+* default values: calculator looses information on default values, so next usage will start from non-defaults
+* data class: will look further into it but so far unsure about proper usage
+* pickling dynamic classes -> looking into workarounds.
+
+### Juncheng
+* updated data class: 
+    * pseudocode examples
+    * implementation of data class and format class, still in early stage, seeks feedback
+
 # 2021-12-09
 ## Morning sprint
 ### Carsten
