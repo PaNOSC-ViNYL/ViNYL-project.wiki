@@ -1,3 +1,64 @@
+# 2021-12-14
+## Morning sprint
+### Carsten 
+* review for shervin, will review Mads' work (mcstasscript)
+### Shervin
+* plans to finish until tomorrow
+### Manuel
+* vacation yesterday
+* will look into lpv interface in shadow
+### Aljosa
+* windows subsystem: should work, needs a bit more testing and tweaking
+### Gergo
+* problems with mcstas version 3 not working
+* ancient python versions ?
+* Mads will look into this issue
+
+### Mads
+* all unittests are now green
+* will add more unittests and update docs, to make ready to merge into master
+
+### Juncheng
+* discussion base data and base format
+* will prepare PR today
+* created example project "plusminus" to demonstrate usage of lpv data and format classes -> should become integration test
+* needs to remove `save_h5()` method from BaseCalculator
+* 2 PRs: change in BaseCalculator, Integration test + examples
+
+### Juan
+#### Presentation: Heat load transport with oasys
+* Finite Elements analysis of power load in new insertion devices (short period, cpmu16)
+* photons/s absorbed in frontend elements needed to estimate pump speed and capacity
+* front end: connection between storage ring and beamline
+* very nice presentation, maybe can become teaching material for wp8
+
+# 2021-12-13
+## Morning sprint
+### Carsten
+* suggests to make a drawing for data class and relations to other entities
+* offers to do more review
+### Mads
+* almost finished usage of lpv in mcstasscript
+* can put a few things to review today
+* suggests to have a retrospective on friday (agreed)
+### Shervin
+* changed type management in units and data
+* will fix dumping issue today
+### Gergo
+* back in office
+* will run mcstas calculation today and prepare results for presentation
+### Aljosa
+* met manuel on docker containers
+* needs to find way how to use container on windows
+### Juan
+* continued on heat load scripts
+* presentation tomorrow at 9
+### Juncheng
+* cleaned up data class, now refactoring into discussed structure
+
+### AoB
+* Demo on Dec. 15 at 15:00 on zoom
+
 # 2021-12-10
 ## Morning sprint
 ### Carsten
