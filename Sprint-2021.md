@@ -1,5 +1,6 @@
 # 2021-12-15
 ## Demo session
+* recording stored locally by Carsten (Zoom/2021-12-15 15.07.46 PaNOSC WP5 meeting)
 ### Manuel: libpyvinyl in shadow
     * use lpv to define and launch shadow calculation
     * add shadow-lpv py script in oasys
@@ -35,7 +36,7 @@
 ### Shervin: various updates on lpv
     * support for numpy array as parameters in lpv
     * support for phys. quantities and units in lpv
-    * naming of accessors for value not final yet.
+    * naming of accessors for value not final yet
    
     
     
