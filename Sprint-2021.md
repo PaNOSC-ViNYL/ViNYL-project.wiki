@@ -1,3 +1,47 @@
+# 2021-12-15
+## Demo session
+### Manuel: libpyvinyl in shadow
+    * use lpv to define and launch shadow calculation
+    * add shadow-lpv py script in oasys
+    -> lpv can be used in simple way to use native containers and interface calculations
+    * many lpv features not used here
+    * Aljosa comments:
+        * oasys container can now be launched in jupyter hub, could with this create shadow script nad execute in docker container
+        * 
+### Aljosa: openpmd raytracing definition and PR to main repo and oasys docker containers
+    * PR submitted, awaiting review
+    * docker container:
+        * local container ready for use, container with xpra (for remote execution) included is still WIP
+        * docker run oasys-local... dl's and starts oasys in user space
+    
+    * Andy comments:
+        * recently getting x11 in containers up and running was difficult. Marco replies that with xpra this is much easier. xpra can be insntalled in the docker image. it opens its own env including oasys and sends it to user backend through browser
+        
+### Juncheng: Libpyvinyl overview and data class
+#### Data class
+    * each calculator requires different input and output
+    * implemented BaseData class to abstract the data objects for various calculators
+    * communication with files is handled here
+    * BaseFormat complements data class to handle formatted file on disk IO 
+    * Parameters class is the state engine for the simulation engines (calculators)
+    * usage example: PlusMinus. Two calculators with different IO mechanisms (file, object)
+
+### Mads: lpv in mcstasscript
+    * project overview: lpv integration in simex, mcstasscript, shadow/oasys
+    * libpyvinyl is now used in McStasScript (in sep. branch)
+    * mcstasscript now issues as depr. warning if parameters are set the old way
+    * this will become the standard way to run mcstasscript in the long run, will have to wait for pip release of lpv.
+
+### Shervin: various updates on lpv
+    * support for numpy array as parameters in lpv
+    * support for phys. quantities and units in lpv
+    * naming of accessors for value not final yet.
+   
+    
+    
+    
+    
+    
 # 2021-12-14
 ## Morning sprint
 ### Carsten 
