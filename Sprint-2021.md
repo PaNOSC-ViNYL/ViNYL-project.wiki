@@ -1,3 +1,101 @@
+# 2021-12-17
+## Carsten
+### Good
+* worked as a team
+* C. managed to contribute to the reviews
+* enjoyed collegial, productive, supportive atmosphere
+* lpv now much closer to being ready for release
+* could rely on others to organize tasks
+### Not good
+* Tasks not completely done
+* did not make use of the scrum board
+* lost track of what is still to be done
+* did not update time estimates or remove tasks that will not get done
+* did not involve Juan and *Gergo* to the best of their abilities
+* could not contribute any code but that's in the nature of things
+
+### Improve
+* use the board (share it in the meetings and force people to relate to the board)
+* be more realistic about what can be done in 14 days
+* don't plan to contribute code myself but focus on review and oversight
+
+### Feedback
+* Jun:
+    * appreciates review efforts
+    * Carsten should even more focus on review and training
+
+## Juncheng
+### Good:
+* power as a team
+* comments and guidance on data class
+* value of discussion
+* learned a lot from others' inputs
+### Not good:
+* efficient communication
+### Suggestions
+* Meet weekly
+
+## Mads:
+### Good
+* close collaboration
+* took the time to meet and discuss before jumping into coding
+* Enjoyed meetings
+* consistent notes
+### Not good
+* add review column to board
+* prioritize review tasks
+* big tasks, hard to break down, e.g. rewrite mcstasscript for libpyvinyl
+
+### Improve
+* Involve Gergo and Juan in coding tasks
+
+## Shervin
+### Good
+* Enjoyed sprint
+* successfull because tasks related to the same library, connected
+* could schedule discussions
+* Time estimates not correct but realized other things missing were added and done
+* Having big tasks was good because overall understanding crucial for success, otherwise would have jumped back and 
+forth much more
+* used slack efficiently
+* overall positively impressed and happy about the outcome
+
+### Not good
+* review not prompt enough
+* time estimates not correct
+
+### Improve
+* Take time to discuss "over coffee" (applies to in-person sprints)
+* Try to meet in person (seconded by Jun)
+* Carsten's role should not be to manage people but individuals should step up to open tasks
+* Weekly meeting ok but should be topical on certain tasks
+
+## Gergo
+### Good
+* enjoyed the sprint, got to know what others are doing
+### Not good
+* task not involved with others
+### Improve
+* would be happy to contribute to central developments
+
+## Aljosa
+### Good
+* initiated new activities on oasys and involve esrf people
+* link tasks from WP8 and deployment of oasys in e-learning platform
+* learned a lot
+
+### Not good
+* did not finish 2nd container
+* not comfortable with IT heavy tasks
+
+### Improve
+* nothing special, events improved by themselves
+* coordinate with oasys developers before sprint
+
+
+
+
+## Retrospective
 # 2021-12-15
 ## Demo session
 * recording stored locally by Carsten (Zoom/2021-12-15 15.07.46 PaNOSC WP5 meeting)
