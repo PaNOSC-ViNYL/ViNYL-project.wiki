@@ -1,4 +1,9 @@
 # PaNOSC - PMC Meetings - Action items for WP5
+## 2022-01-19
+* TR input from WP5 needed
+    * address notes from last report, in the eu project portal
+* simex container issues
+
 ## 2021-07-21
 * Review expands dashboard on connection panosc-expands wp's https://github.com/ExPaNDS-eu/ExPaNDS/wiki/Mapping-ExPaNDS-and-PaNOSC-activities 
 * WP5 review will happen on September 1st

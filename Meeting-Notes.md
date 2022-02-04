@@ -1,5 +1,79 @@
 # Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
+## 2022-01-28
+### Shervin
+* Worked on  PRs, need green light for #36 ([ ] TODO Carsten), 
+* thoughts on instrument db apis
+  - need requirements before sprint
+  - implementation during sprint
+  - need repo and open issue(s) to start discussion, initial PR with prototype API like for dataclass
+  - should start from tests, 
+  - discussion scheduled for next meeting
+### Mads
+* worked on documentation, ready for libpyvinyl release
+* reviewed dataclass in lpv
+* needs to implement data classes for mcstas data
+### Juncheng
+* received commenst on data class by gergo and mads, addresses them by early next week
+* noticed that PR misses updates of base calculator, will create new PR
+* plan to finish by wednesday
+* release then needs to be postponed by one wook
+* partial testing with simex done
+
+### Aljosa
+* got review from openpmd for raytracing 
+ - need to make clear it's also for protons etc.
+ - fix index -> +1
+ 
+ ### Gergo
+ - commented on reviewsubmitted notebook to stella
+ 
+ ###
+
+## 2022-01-21
+### Plan for libpyvinyl
+#### PRs -> issue #43
+* BaseData etc.
+* Various smaller ones
+* Merge in given order
+* Review tasks
+* new release beginning of February -> version ?
+* documentation will be taken care of after release, API docs will be accurate. 
+* Currently docs are on readthedocs -> move to github? don't touch now, maybe later
+* generate examples
+* write down thoughts about how it is going to be used
+* carsten, mads, shervin, gergo to review PR #37.
+### Oasys container
+* looking into running oasys directly from jupyter hub
+* re deliverable: oasys wspace repo fine? will improve a bit, add more beamlines. in workspace
+add more information
+* oasys course on pan-learning is in the planning
+* oasys tutorial in hercules course this year (march)
+* start creating videos
+
+
+
+## 2022-01-14
+### Instrument database: -> library of examples. should contain instrument descriptions, can then be used for benchmark studies
+* thales instrument description (shervin)
+* spb-sfx -> juncheng
+* pr from sprint 80% done, will need review by carsten
+* finished jupyter notebook
+
+### Mads
+* finished most work to use lpv in mcstasscript
+* had to move from travis to github actions
+* needed to update documentation -> now in sphinx, not yet the pip released version (?)
+* documentation on github pages, not rtd. should lpv follow the same pattern?
+* [https://mads-bertelsen.github.io/](https://mads-bertelsen.github.io/)
+
+### cloud deployment: -> need example
+- should be structured along the same way as elearning (wp8)
+
+### simex
+- juncheng working on comments from sprint
+- use lysozyme dataset for benchmark study, will be used in wp4 demonstrator
+
 
 The meeting takes place in zoom. Please contact the repo's maintainer if you want to participate.
 
