@@ -1,4 +1,16 @@
-# Bi-Weekly PaNOSC WP5 VTC: Fridays at 1pm
+# Weekly PaNOSC WP5 VTC: Fridays at 1pm
+
+## 2022-02-04
+### Topic: instrument database API
+- A design testing was created: https://github.com/PaNOSC-ViNYL/instrumentDataBaseAPI/blob/design/tests/test_instrumentdatabaseapi.py
+- Compatibility of parameter classes: Shervin will open an issue discussing that.
+- `instrument.set_sample` and `.set_sample_env functions` are needed. They are wrppers for setting sample-involved simulation tools.
+- Tracking changes of instruments is hard
+- It can be expected that 80% of the users would only download the instrument,
+only 20% will contribute/modify the instrument database
+- Some changes are required in `instrument`.
+- The overall license to choose. MIT? BSD? GPL? Maybe Carsten can give some suggestions. What is the requirement of PaNOSC/EU?
+
 
 ## 2022-01-28
 ### Shervin
