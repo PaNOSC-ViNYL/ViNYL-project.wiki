@@ -1,15 +1,33 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
+## 2022-02-11
+### Instr.DB planning status
+* see issues in instrumentdatabaseapi repo and here
+* branch "design" in instrumentdatabaseapi repo
+* sprint: get one simex and one mcstas instrument
+### libpyvinyl docs
+* Improve introduction
+* Design guide, how is lpv intended to be used
+* Add *DataClass* to Reference Manual
+
+### ELI
+* need suggestions for MD based laser-matter interaction
+
+### oasys&jupyter container video
+
 ## 2022-02-04
 ### Topic: instrument database API
 - A design testing was created: https://github.com/PaNOSC-ViNYL/instrumentDataBaseAPI/blob/design/tests/test_instrumentdatabaseapi.py
-- Compatibility of parameter classes: Shervin will open an issue discussing that.
-- `instrument.set_sample` and `.set_sample_env functions` are needed. They are wrppers for setting sample-involved simulation tools.
+- Compatibility of parameter classes in libpyvinyl: Shervin will open an issue discussing that.
+- `instrument.set_sample` and `instrument.set_sample_env()` functions are needed. They are wrappers for setting sample-involved simulation tools.
 - Tracking changes of instruments is hard
 - It can be expected that 80% of the users would only download the instrument,
 only 20% will contribute/modify the instrument database
-- Some changes are required in `instrument`.
+- Some changes are required in `instrument`:
+  - required functions to be implemented
 - The overall license to choose. MIT? BSD? GPL? Maybe Carsten can give some suggestions. What is the requirement of PaNOSC/EU?
+  -> not GPL, should be a license that allows linking and packaging in commercial software (could be LGPL)
+  -> 
 
 
 ## 2022-01-28
