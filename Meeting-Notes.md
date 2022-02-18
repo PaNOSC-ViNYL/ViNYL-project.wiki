@@ -1,4 +1,9 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
+## 2022-02-19
+### Sprint planning
+* Carsten presents the sprint board and edits according to comments
+* Please all review the board and add stuff as needed
+
 
 ## 2022-02-11
 ### Instr.DB planning status
