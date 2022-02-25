@@ -1,5 +1,14 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
-## 2022-02-19
+## 2022-02-25
+### Sprint:
+#### Instrument database:
+* tasks are in issue #1 in istrumentdatabaseAPI repo (see project)
+* shervin has a prototype instrument for D22@ILL, can maybe adopt it in simex-lite
+
+#### Libpyvinyl
+* reviewed by Shervin -> remove unneeded files (ignore)
+
+## 2022-02-18
 ### Sprint planning
 * Carsten presents the sprint board and edits according to comments
 * Please all review the board and add stuff as needed
