@@ -1,4 +1,38 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
+
+2022-03-25
+Attendees: Juncheng, Manuel, Mads, Aljosa, Juan, Shervin
+
+Shervin:
+Github CI
+- Tigger documentation generation
+
+Database API
+- Documentation for that
+- libpyvinyl
+- Set the documentation
+- The features should be available
+- Jun will send out the SimEx-Lite instrument exmaple
+- Next week DEMO of the API
+
+Jun
+- SimEx-Lite PR addressing
+
+Mads
+- New release McStatsScript based libpyvinyl has been published
+
+Manuel
+- OASYS wofry, submit a paper
+
+Juan
+- Ressearch and paper
+
+Aljosa
+- WISER
+- Deliverable
+
+
+
 ## 2022-02-25
 ### Sprint:
 #### Instrument database:
