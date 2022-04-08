@@ -1,5 +1,31 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
+2022-04-08
+
+Mads
+    - Instrument database in the notebook possible?
+    - How complicated should the notebooks be?
+
+Shervin
+- Define Master parameters in the instrument script could be tedious.
+- Proposed dedicated meeting about the instrument database next week.
+- Should not rely on the default parameters for the instrument script in the database.
+- Current master after squashing lost all the contributing information, which is not good.
+- Populating the database
+	- SimEx-Lite example was valuable
+	- Sphinx plugin to extract type hint for variable type documentation.
+	- Added SimEx-Lite and ILL examples to the instrument database.
+
+Juncheng
+- Shared some thing learnt from the collaborative workshop
+	- https://hypothesis.readthedocs.io/en/latest/index.html
+	- https://researchcodereviewcommunity.github.io/dev-review/
+	- https://otter.ai/
+
+Gergely
+- Summer school
+
+
 2022-03-25
 Attendees: Juncheng, Manuel, Mads, Aljosa, Juan, Shervin
 
