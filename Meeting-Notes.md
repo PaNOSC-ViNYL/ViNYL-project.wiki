@@ -2,12 +2,14 @@
 
 ## 2022-05-06
 ### Towards D5.3
+* Aljosa added material to report
 
 
 ### Cloud services
 * currently only with accounts (McStas, Simex, Oasys)
 
 ### Towards M5.3
+* Aljosa added material on simex-shadow interface to report
 * documentation is becoming more mature
 * layout still needs some work.
 * work is in docs-shervin branch
