@@ -1,6 +1,23 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
-2022-04-08
+## 2022-05-06
+### Towards D5.3
+
+
+### Cloud services
+* currently only with accounts (McStas, Simex, Oasys)
+
+### Towards M5.3
+* documentation is becoming more mature
+* layout still needs some work.
+* work is in docs-shervin branch
+* carsten to provide feedback after monday/tuesday
+* docs finalization is highest prio
+* instrumente database ok -> shervin will add links to report
+* instrument database api still needs work
+* reports: work on github version, not overleaf
+
+## 2022-04-08
 
 Mads
     - Instrument database in the notebook possible?
