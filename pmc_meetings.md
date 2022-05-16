@@ -1,4 +1,7 @@
 # PaNOSC - PMC Meetings - Action items for WP5
+## 2022-05-11
+TODO: d1.9 MIDyear summary wp5 contrib.
+TODO: mint a doi for libpyvinyl release -> goes into milestone and repo
 ## 2022-01-19
 * TR input from WP5 needed
     * address notes from last report, in the eu project portal
