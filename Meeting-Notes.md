@@ -1,5 +1,18 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
+## 2022-06-17
+### Upcoming deliverables
+- Carsten explains his ideas behind this Deliverable
+- Juncheng and Carsten and Fabio will meet next Wednesday to discuss SFX application
+### Juncheng reports from f2f meeting
+- Every institution needs to think about sustainability plans
+- Possible funding schemes were presented by Andy, due in 2023 including maintenance money
+### Shervin
+- put 3axis spectrometer instrument into instrumentDB
+- demonstrates scanning of energy distributions and plotting for validation
+- suggests adding mcstas-openpmd-IO module to next mcstasscript release
+- mads provides some comments and pointers to solutions for coding problems
+- 
 ## 2022-05-06
 ### Towards D5.3
 * Aljosa added material to report
