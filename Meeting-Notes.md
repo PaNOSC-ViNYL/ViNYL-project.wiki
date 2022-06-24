@@ -1,5 +1,17 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
+## 2022-06-24
+### Juncheng & Carsten
+- will use sfx example for deliverable D5.4
+- IO performance may deteriorate but this is not a major issue
+- Carsten supports the plan, Jun will go ahead with it
+
+### PR for libpyvinyl  (markdown rendering)
+- needs review (CFG, SN, MB)
+
+### Shervin
+- looking for benchmark data, hard to get
+
 ## 2022-06-17
 ### Upcoming deliverables
 - Carsten explains his ideas behind this Deliverable
