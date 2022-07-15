@@ -1,4 +1,54 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
+## 2022-07-15
+### Juncheng
+- met andy and jordi at esrf
+- new eosc project may be in the planning
+- performing sfx + data analysis workflow, works with alexey (xwise): can read sim data and analyse
+    - ask alexey to present in this meeting in ~3weeks
+    
+### Mads
+- improved visual workflow in mcstas
+- mcstas workshop, remade all material into notebooks
+- featuring quizzes with answer checking
+- -> new users
+- preparing for ICNS conference in Argentina on McStasScript, 
+- workshop on good data practise in september
+
+### Carsten
+- gives short summary about wavefront4ML project
+
+## 2022-05-20
+### Deliverable
+* need to fix layout -> Juncheng
+* add top table -> Juncheng
+### D1.9
+- Carsten provide examples (D1.8)
+
+### Juncheng: libpyvinyl
+- plan to release simex-lite
+
+### Mads: 
+- improving McStasScript
+- merged pr to make more compatible with lpv
+- added geometry visualizer to debug geometries (coordinate system references)
+- Shervin and Gergo provide comment
+
+### Aljosa
+- will work more on WP8 
+
+### Shervin
+- Finishing the IDB-API with documentation for users and for developers
+- populate IDB with ILL components
+- suggests to have sprint and/or in-person meeting
+- maybe at panosc end meeting
+
+### Gergo
+- summerschool and preparing for workshops
+
+### Other comments
+- visar running on openstack, requiring substantial resources
+- wp5 shows that different solutions are possible (jupyter + gui components), better maintainable through containers
+- shervin sees visars main point in AAI provision to services at facilities
 
 ## 2022-06-24
 ### Juncheng & Carsten
