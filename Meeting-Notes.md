@@ -1,4 +1,54 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
+## 2022-09-02
+
+
+### Planning
+https://github.com/orgs/PaNOSC-ViNYL/projects/5/views/1
+
+* iterative workflow: DA part (xwiz) is not a notebook tool -> PMC (Carsten)
+* date for 1week sprint: end september/early october: sept. 26-30
+* when is the final panosc meeting?
+* please update items on https://github.com/orgs/PaNOSC-ViNYL/projects/5/views/1
+
+### Juncheng
+* continued DA+Sim use case
+* Generating data to be analyzed
+* Will generate dedicated tool if/after pilot works
+
+### Mads
+* ctd on McStasScript:
+    - output parser (sorting, highlighting)
+* awarded EANS award
+* preparing for summer school at ELI-ALPS
+
+### Shervin
+* prepared PRs for libpyvinyl, iDB, IDB-API, to be reviewed
+
+
+### Aljosa
+* preparing for summer school(s)
+* gapd calculator is interfaced through oasys
+* will implement smooth dependency check to avoid having to take care of simex & gapd installation on oasys site
+
+### Manolo
+* summer student developed a video on oasys (on panosc website)
+* paper with singapore group, required changes in shadow3
+* new paper on wofry
+* worked on shadow3 <-> lpv coupling, mostly working, some tunings required. will provide issues on github to clarify some roughnesses
+* juan contributing to summer school
+* contribution to simex-in-oasys calculator, can be discussed next meeting
+
+
+
+
+
+
+
+
+
+
+
+
 ## 2022-07-15
 ### Juncheng
 - met andy and jordi at esrf
