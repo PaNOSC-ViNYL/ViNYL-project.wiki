@@ -1,0 +1,49 @@
+Sprint board: 
+* Monday Sept. 26
+
+
+* Tuesday Sept. 27
+** Mads
+- entry template for instrumentDB, has prototype, will discuss with shervin
+- will use that template to put in neutron-matter interaction
+
+
+** Shervin
+- demoed instDB working principle, triggered discussion with mads
+- answered manuel's questions on lpv
+- writing documentation
+
+** Juncheng
+- create module in simex-lite to interface instrumentDB API
+- found and addressed bug in diffraction
+
+** Aljosa (via slack)
+ I will proceed with the work on the SimEx-Oasys widget becoming a part of the add-on. Yesterday I already made some commits into the repo and today I will put everything on PyPI. Then the first point from my task list in github will be done (https://github.com/orgs/PaNOSC-ViNYL/projects/5/views/1).
+For #2 I will need to work with Juncheng on the UI.
+
+** Gergo 
+- working on simex notebook
+
+
+* Wednesday Sept. 28
+
+
+* Thursday Sept. 29
+
+
+* Friday Sept. 30
+
+
+* Monday Oct. 3
+
+
+* Tuesday Oct. 4
+
+
+* Wednesday Oct. 5
+
+
+* Thursday Oct. 6
+
+
+* Friday Oct. 7
