@@ -29,6 +29,13 @@ For #2 I will need to work with Juncheng on the UI.
 ** Mads
 Implemented ability to run parts of McStasScript instrument, saving and/or loading from file. Still has a few kinks to work out with location of generated file and loading these.
 
+** Aljosa
+SimEx-Oasys widget is now a part of OASYS1-PaNOSC add-on for Oasys (on PyPI v0.3.0).
+
+SimEx is not a requirement and not having the module does not break the add-on and Oasys installation. The user gets a warning message in case SimEx is not installed. I will continue to work on a short documentation on how to properly install GAPD in the correct environment.
+
+When Juncheng is available we will work on the improvements to the UI for a real use case.
+
 * Thursday Sept. 29
 
 
