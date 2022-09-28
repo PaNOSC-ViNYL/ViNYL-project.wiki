@@ -41,6 +41,11 @@ I have been exploring ways to simplify the writing of a McStas instrument in the
 
 I have also trying to split one instrument into multiple calculators.
 
+** Juncheng
+The draft of the SPB-SFX instrument example using SimEx-Lite is created. It worked as expected. https://github.com/PaNOSC-ViNYL/instrument_database/tree/spb/institutes/EuXFEL/instruments/SPB-SFX/HEAD/simex-lite
+
+Jun and Shervin will polish it today.
+
 * Thursday Sept. 29
 
 
