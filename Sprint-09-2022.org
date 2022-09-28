@@ -26,7 +26,8 @@ For #2 I will need to work with Juncheng on the UI.
 
 
 * Wednesday Sept. 28
-
+** Mads
+Implemented ability to run parts of McStasScript instrument, saving and/or loading from file. Still has a few kinks to work out with location of generated file and loading these.
 
 * Thursday Sept. 29
 
