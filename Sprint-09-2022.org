@@ -36,6 +36,11 @@ SimEx is not a requirement and not having the module does not break the add-on a
 
 When Juncheng is available we will work on the improvements to the UI for a real use case.
 
+** Shervin
+I have been exploring ways to simplify the writing of a McStas instrument in the instrument database adding functions that reduce the amount of code to be written by the instrument maintainer.
+
+I have also trying to split one instrument into multiple calculators.
+
 * Thursday Sept. 29
 
 
