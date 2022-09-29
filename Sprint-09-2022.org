@@ -48,6 +48,8 @@ Jun and Shervin will polish it today.
 
 * Thursday Sept. 29
 
+** Mads
+Showed progress on cutting McStas instruments into subsets, saving the beam to disk or loading at start/end of subset. This proof of concept was necessary to ensure we could make a simple template for the instrument database where users can split the instrument as needed later.
 
 * Friday Sept. 30
 
