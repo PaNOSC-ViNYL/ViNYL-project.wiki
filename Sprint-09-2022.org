@@ -57,6 +57,28 @@ Showed progress on cutting McStas instruments into subsets, saving the beam to d
  - With the help of Jun I have a fix for McStasScript to add the MCPL output file to the list of outputs of the calculator.
 
 * Friday Sept. 30
+** General: Sprint ends today, some people will continue, demos next Friday
+** Gergo:
+- struggles with pdb file
+- tries to get pmi_analysis to work, implemented accessor functions for important but hidden attributes
+** Juncheng
+- worked with shervin on integrating simex-lite and instrumentDB, seems to work well at this point
+- briefly demoed a workflow script
+- will now work on DA-SIM coupling
+** Aljosa
+- worked on change of user interface towards json for gapd diffractor in oasys
+- started on documentation for installation
+- could turn simex-widgets into a oasys addon
+** Mads
+- can split mcstas instr. into sections (demod yesterday)
+- metadata text file in folder describes beam dumps
+- has permission to upload ESS instrument into instrumentDB !
+- will support shervin in finishing 
+** Shervin
+- finished sectioning thales instrument into multiple calculators
+- paths should be absolute to avoid breaks
+- will try to finish remaining tasks and release instrumentDB on pypi and lpv, maybe even mcstasscript
+- not working on python next week but finish digital twin prototype for thales, so can start instrument in visa
 
 
 * Monday Oct. 3
