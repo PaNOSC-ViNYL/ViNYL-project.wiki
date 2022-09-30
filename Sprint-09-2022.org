@@ -51,6 +51,11 @@ Jun and Shervin will polish it today.
 ** Mads
 Showed progress on cutting McStas instruments into subsets, saving the beam to disk or loading at start/end of subset. This proof of concept was necessary to ensure we could make a simple template for the instrument database where users can split the instrument as needed later.
 
+** Shervin
+ - Finished the sectioning of an instrument into multiple calculators with a single extra command w.r.t. to the way of implementing the instrument as a single calculator in McStasScript.
+ - One remaining issue related to the bridge between one calculator and the following: the path of output file of the previous calculator is not correctly passed to the following to be used as input.
+ - With the help of Jun I have a fix for McStasScript to add the MCPL output file to the list of outputs of the calculator.
+
 * Friday Sept. 30
 
 
