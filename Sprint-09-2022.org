@@ -1,5 +1,5 @@
-Sprint board: 
 * Monday Sept. 26
+no notes taken
 
 
 * Tuesday Sept. 27
@@ -79,18 +79,6 @@ Showed progress on cutting McStas instruments into subsets, saving the beam to d
 - paths should be absolute to avoid breaks
 - will try to finish remaining tasks and release instrumentDB on pypi and lpv, maybe even mcstasscript
 - not working on python next week but finish digital twin prototype for thales, so can start instrument in visa
-
-
-* Monday Oct. 3
-
-
-* Tuesday Oct. 4
-
-
-* Wednesday Oct. 5
-
-
-* Thursday Oct. 6
 
 
 * Friday Oct. 7
