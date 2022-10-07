@@ -94,3 +94,22 @@ Showed progress on cutting McStas instruments into subsets, saving the beam to d
 
 
 * Friday Oct. 7
+** Demos
+*** Mads: McStasScript interacting with InstrumentDB
+*** Gergo, Mousumi: Laser-matter interaction
+- various issues with pmi data
+    - need to visualize system before simulation to check sanity
+    - need to visualize hdf5 output from pmi
+*** Shervin
+ - Demos how to setup instruments with libpyvinyl derived classes
+ - can insert monitor components at arbitrary positions in the beamline
+ - can restart from the first changed component (implemented using hashes)
+
+*** Manuel (and Aljosa)
+- workspace repo downloader now a main component of oasys
+- simex widget for diffraction is ready to use, must have GAPD installed.
+
+Carsten asks everyone to compile a written report on the sprint results and work being done during the current reporting period (Dec. 2021 until now) including status and perspectives in the various simulation frameworks, libraries (libpyvinyl, instrumentdatabase, instrumentdatabaseapi)
+
+
+
