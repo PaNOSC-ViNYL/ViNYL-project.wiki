@@ -1,6 +1,11 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
-## 2022-09-02
 
+## 2022-10-14
+
+###Juncheng
+Still sick. Working example of EuXFEL SPB instrument: https://github.com/PaNOSC-ViNYL/instrument_database/pull/1
+
+## 2022-09-02
 
 ### Planning
 https://github.com/orgs/PaNOSC-ViNYL/projects/5/views/1
