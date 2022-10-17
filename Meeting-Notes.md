@@ -2,8 +2,11 @@
 
 ## 2022-10-14
 
-###Juncheng
+### Juncheng
 Still sick. Working example of EuXFEL SPB instrument: https://github.com/PaNOSC-ViNYL/instrument_database/pull/1
+
+### Mads
+Added unit tests for latest feature branch of McStasScript and merged with master. Fixed some issues that had crept in from merging a few pull requests on the master branch. Will make a pip release shortly, bringing the new feature of cutting the instrument into pieces online, along with documentation updates.
 
 ## 2022-09-02
 
