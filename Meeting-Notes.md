@@ -1,5 +1,30 @@
 # Weekly PaNOSC WP5 VTC: Fridays at 1pm
 
+## 2022-10-21
+### Documentation of RI contributions
+#### Mads (feedback)
+- generally very good and readable.
+- refer to tasks and deliverables that each contribution belongs to
+- add references and cross links (to code repos, datasets, etc.)
+- summarize main outcome (bullet points ok)
+#### General comments for all
+- use Mads document as starting point where everyone can enter their contributions
+- all documents should go into this repo under documents/reports
+- important: refer to Ts and Ds 
+
+### PaNOSC closing event
+- Grenoble, Nov. 29-30
+- suggest shervin gives the speach.
+- as shervin not present, final dec. still pending
+
+### Juncheng
+- checked all PRs for lpv, will make new release
+
+### Mads
+- prepares for releasing our developments via conda (conda-forge)
+- dynamic reading and writing is now public and documented and tested
+- worked on putting NMX instrument on InstrumentDB. This will become the template for how to add ESS instruments to the IDB
+
 ## 2022-10-14
 
 ### Juncheng
