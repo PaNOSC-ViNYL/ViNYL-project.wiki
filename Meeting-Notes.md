@@ -25,6 +25,10 @@
 - dynamic reading and writing is now public and documented and tested
 - worked on putting NMX instrument on InstrumentDB. This will become the template for how to add ESS instruments to the IDB
 
+### Aljosa
+- OASYS-SimEx interaction widget upgrade is complete (accessible as `v0.3.2` on PyPI)
+- A JSON file is used to pass parameters to SimEx (can be easily extended in the future)
+
 ## 2022-10-14
 
 ### Juncheng
